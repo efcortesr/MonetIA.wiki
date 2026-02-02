@@ -7,7 +7,7 @@
 
 **Reportes**
 --
-1. Weekly
+1. [Reuniones Semanales]()
 2. Retrospectiva
 
  
