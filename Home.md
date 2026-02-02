@@ -10,4 +10,6 @@
 1. [Reuniones Semanales](https://github.com/efcortesr/MonetIA/wiki/Weeklys)
 2. Retrospectiva
 
- 
+**Actividades**
+--
+1. [Requerimientos]()
