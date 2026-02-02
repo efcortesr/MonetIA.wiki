@@ -1,7 +1,12 @@
-**Entregables**
+**Sprint**
 --
-1. Entregable 1
-2. Entregable 2
-3. Entregable 3
-4. Entregable 4
+1. Sprint 0
+2. Sprint 1
+3. Sprint 2
+4. Sprint 3
 
+**Reportes**
+1. Weekly
+2. Retrospectiva
+
+ 
