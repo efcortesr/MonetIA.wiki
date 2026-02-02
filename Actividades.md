@@ -26,3 +26,11 @@
 | RF 14 | Solicitud de asesoría financiera humana | El sistema debe permitir al usuario solicitar una sesión de asesoría financiera con un asesor humano desde la aplicación. |
 | RF 15 | Gestión de agendamiento y pago | El sistema debe gestionar el agendamiento y el pago de las sesiones de asesoría financiera dentro de la plataforma. |
 
+# 3. Requerimientos no funcionales
+| ID     | Requisito                  | Descripción |
+|--------|----------------------------|-------------|
+| RNF 01 | Usabilidad                 | La interfaz debe ser clara, simple y comprensible para usuarios sin formación financiera. |
+| RNF 02 | Accesibilidad              | La aplicación debe usar lenguaje claro y evitar tecnicismos financieros complejos. |
+| RNF 03 | Seguridad de la información | Los datos financieros del usuario deben almacenarse de forma segura y cifrada. |
+| RNF 04 | Disponibilidad             | La aplicación debe estar disponible la mayor parte del tiempo, minimizando caídas del sistema. |
+
