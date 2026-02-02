@@ -12,4 +12,5 @@
 
 **Actividades**
 --
-1. [Requerimientos]()
+1. Equipo de trabajo
+2. [Requerimientos Funcionales]()
