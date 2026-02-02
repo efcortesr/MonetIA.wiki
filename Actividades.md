@@ -8,8 +8,8 @@
 
 
 # 2. Requerimientos Funcionales
-| ID      | Requisito | Descripción |
-|------------|-----------|-------------|
+| ID            | Requisito | Descripción |
+|---------------|-----------|-------------|
 |RF-01   | Registro y autenticación de usuarios | El sistema debe permitir que los usuarios se registren e inicien sesión de forma segura mediante correo electrónico y contraseña. |
 |RF-02   | Carga de extractos bancarios | El sistema debe permitir al usuario subir extractos bancarios en formato PDF. |
 |RF-03   | Conexión opcional con correo electrónico | El sistema debe permitir, de manera opcional y con consentimiento explícito, conectar una cuenta de correo para detectar y procesar extractos financieros automáticamente. |
