@@ -13,4 +13,4 @@
 **Actividades**
 --
 1. [Equipo de trabajo](https://github.com/efcortesr/MonetIA/wiki/Actividades#1-equipos-de-trabajo)
-2. [Requerimientos Funcionales]()
+2. [Requerimientos Funcionales](https://github.com/efcortesr/MonetIA/wiki/Actividades#2-requerimientos-funcionales)
