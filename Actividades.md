@@ -1,4 +1,4 @@
-**Equipos de trabajo**
+# 1. Equipos de trabajo
 
 |            **Nombre**          |        **GitHub**       |    Correo               |   **Rol (Sprint 0)**    | 
 |--------------------------------|-------------------------|-------------------------|-------------------------|
@@ -7,5 +7,4 @@
 | **Sara Hurtado **              | @shurtadom3             | shurtadom3@eafit.edu.co | Developer               |  
 
 
-
-**Requerimientos**
+# 2. Requerimientos Funcionales
