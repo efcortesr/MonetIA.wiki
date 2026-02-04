@@ -8,22 +8,28 @@
 
 
 # 2. Requerimientos Funcionales
-| ID     | Requisito | Descripción |
-|--------|-----------|-------------|
-| RF 01 | Registro y autenticación de usuarios | El sistema debe permitir que los usuarios se registren e inicien sesión de forma segura mediante correo electrónico y contraseña. |
-| RF 02 | Carga de extractos bancarios | El sistema debe permitir al usuario subir extractos bancarios en formato PDF. |
-| RF 03 | Procesamiento de documentos financieros | El sistema debe extraer información relevante de los extractos bancarios, como fecha, monto, comercio y tipo de transacción. |
-| RF 04 | Clasificación automática de gastos | El sistema debe clasificar automáticamente las transacciones en categorías comprensibles como Alimentación, Vivienda, Transporte, Deudas, Ocio y Ahorro. |
-| RF 05 | Visualización de información financiera | El sistema debe mostrar los datos financieros mediante gráficos y visualizaciones simples e intuitivas. |
-| RF 06 | Asistente conversacional inteligente | El sistema debe incluir un asistente conversacional que permita al usuario interactuar usando lenguaje natural. |
-| RF 07 | Interpretación de objetivos financieros | El asistente debe interpretar objetivos expresados en lenguaje natural, como “Quiero pagar mis deudas”, “Necesito organizar mis gastos” o “Quiero ahorrar más”. |
-| RF 08 | Generación de planes financieros personalizados | El sistema debe generar planes financieros progresivos y personalizados basados en la situación del usuario y sus objetivos. |
-| RF 09 | Priorización de urgencias financieras | El sistema debe priorizar deudas, gastos fijos y necesidades básicas antes de sugerir ahorro u ocio. |
-| RF 10 | Seguimiento del progreso | El sistema debe permitir al usuario visualizar su progreso frente a los objetivos financieros planteados. |
-| RF 11 | Consejos de inversión personalizados | El sistema debe sugerir consejos de inversión adaptados al perfil financiero del usuario, considerando ingresos, gastos y nivel de riesgo. |
-| RF 12 | Selección de tolerancia al riesgo | El sistema debe permitir al usuario seleccionar su nivel de tolerancia al riesgo (bajo, medio, alto) para personalizar las recomendaciones de inversión. |
-| RF 13 | Solicitud de asesoría financiera humana | El sistema debe permitir al usuario solicitar una sesión de asesoría financiera con un asesor humano desde la aplicación. |
-| RF 14 | Gestión de agendamiento y pago | El sistema debe gestionar el agendamiento y el pago de las sesiones de asesoría financiera dentro de la plataforma. |
+# 📌 Requerimientos Funcionales – BudgetMind
+
+| Código | Requerimiento |
+|------|---------------|
+| RF1 | El sistema debe permitir el registro e inicio de sesión de usuarios. |
+| RF2 | El sistema debe permitir la creación y gestión de proyectos. |
+| RF3 | El sistema debe permitir asignar un presupuesto inicial a cada proyecto. |
+| RF4 | El sistema debe permitir definir responsables para cada proyecto. |
+| RF5 | El sistema debe permitir el registro de gastos asociados a un proyecto. |
+| RF6 | El sistema debe permitir clasificar los gastos por categorías. |
+| RF7 | El sistema debe calcular automáticamente el gasto total del proyecto. |
+| RF8 | El sistema debe comparar el presupuesto asignado con el gasto real. |
+| RF9 | El sistema debe mostrar el saldo disponible del proyecto. |
+| RF10 | El sistema debe generar alertas ante posibles sobrecostos. |
+| RF11 | El sistema debe analizar el historial de gastos del proyecto mediante inteligencia artificial. |
+| RF12 | El sistema debe predecir desviaciones presupuestarias futuras. |
+| RF13 | El sistema debe generar recomendaciones para optimizar el uso del presupuesto. |
+| RF14 | El sistema debe permitir consultas financieras mediante un asistente conversacional. |
+| RF15 | El sistema debe permitir exportar reportes financieros y presupuestarios en formatos como PDF o Excel. |
+| RF16 | El sistema debe mostrar la información financiera mediante dashboards interactivos, gráficos y tablas claras. |
+| RF17 | El sistema debe permitir visualizar indicadores como desviación presupuestaria, porcentaje de ejecución y consumo del presupuesto. |
+
 
 # 3. Requerimientos no funcionales
 | ID     | Requisito                  | Descripción |
