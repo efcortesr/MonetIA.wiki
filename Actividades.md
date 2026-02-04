@@ -8,7 +8,6 @@
 
 
 # 2. Requerimientos Funcionales
-# 📌 Requerimientos Funcionales – BudgetMind
 
 | Código | Requerimiento |
 |------|---------------|
@@ -32,10 +31,13 @@
 
 
 # 3. Requerimientos no funcionales
-| ID     | Requisito                  | Descripción |
-|--------|----------------------------|-------------|
-| RNF 01 | Usabilidad                 | La interfaz debe ser clara, simple y comprensible para usuarios sin formación financiera. |
-| RNF 02 | Accesibilidad              | La aplicación debe usar lenguaje claro y evitar tecnicismos financieros complejos. |
-| RNF 03 | Seguridad de la información | Los datos financieros del usuario deben almacenarse de forma segura y cifrada. |
-| RNF 04 | Disponibilidad             | La aplicación debe estar disponible la mayor parte del tiempo, minimizando caídas del sistema. |
+
+| Código | Categoría | Requerimiento |
+|------|----------|---------------|
+| RNF15 | Usabilidad | El sistema debe ser intuitivo y fácil de usar para usuarios no expertos. |
+| RNF16 | Rendimiento | El sistema debe procesar la información financiera en tiempos aceptables. |
+| RNF17 | Seguridad | El sistema debe garantizar la confidencialidad y protección de los datos financieros. |
+| RNF18 | Escalabilidad | El sistema debe soportar el crecimiento en número de usuarios y proyectos. |
+| RNF19 | Mantenibilidad | El sistema debe permitir la incorporación de mejoras futuras. |
+
 
