@@ -36,7 +36,7 @@
 |------|----------|---------------|
 | RNF15 | Usabilidad | El sistema debe ser intuitivo y fácil de usar para usuarios no expertos. |
 | RNF16 | Rendimiento | El sistema debe procesar la información financiera en tiempos aceptables. |
-| RNF17 | Seguridad | El sistema debe garantizar la confidencialidad y protección de los datos financieros. |
+| RNF17 | Seguridad | El sistema debe garantizar la confidencialidad y protección de los datos financieros de los proyectos. |
 | RNF18 | Escalabilidad | El sistema debe soportar el crecimiento en número de usuarios y proyectos. |
 | RNF19 | Mantenibilidad | El sistema debe permitir la incorporación de mejoras futuras. |
 
