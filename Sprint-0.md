@@ -12,7 +12,7 @@ No solo muestra números: piensa, advierte y recomienda
 | **Emmanuel Cortés** | @efcortesr | efcortesr@eafit.edu.co | Scrum Master / Developer | <img src="https://github.com/user-attachments/assets/928d1833-c8e0-4731-bc22-6864feff7ab2" width="120"/> |
 | **Samuel Arango** | @samuArango01 | sarangoe3@eafit.edu.co | Developer | <img src="https://github.com/user-attachments/assets/a46e886b-0b34-45c7-8413-4d68b6b45f4d" width="120"/> |
 | **Sara Hurtado** | @shurtadom3 | shurtadom3@eafit.edu.co | Developer | <img src="https://github.com/user-attachments/assets/b5953220-95db-474e-80f2-b274872e14db" width="120"/> |
-| **Angela Goméz**| amgomezr4@eafit.edu.co| Product Owner||
+| **Angela Goméz**|| amgomezr4@eafit.edu.co| Product Owner||
 
 
 ## Público objetivo y contexto
