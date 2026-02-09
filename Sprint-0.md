@@ -91,29 +91,37 @@ No solo muestra números: piensa, advierte y recomienda
 
     Unidad de trabajo gestionada dentro de MonetIA que agrupa presupuestos, gastos, análisis y recomendaciones con el objetivo de controlar la rentabilidad.
 
-Pyme
-Pequeña o mediana empresa que utiliza MonetIA para mejorar la gestión financiera de sus proyectos y reducir pérdidas por sobrecostos.
+* **Pyme**
 
-Recomendación Accionable
-Sugerencia específica generada por MonetIA que indica acciones concretas para corregir o prevenir desviaciones financieras en un proyecto.
+    Pequeña o mediana empresa que utiliza MonetIA para mejorar la gestión financiera de sus proyectos y reducir pérdidas por sobrecostos.
 
-Registro de Gastos
-Proceso mediante el cual los usuarios ingresan gastos asociados a un proyecto en MonetIA, de forma manual o automática.
+* **Recomendación Accionable**
 
-Rentabilidad del Proyecto
-Indicador financiero que mide la relación entre los ingresos y los costos de un proyecto, utilizado para evaluar su éxito económico.
+    Sugerencia específica generada por MonetIA que indica acciones concretas para corregir o prevenir desviaciones financieras en un proyecto.
 
-Riesgo Financiero
-Posibilidad de que un proyecto incurra en pérdidas económicas debido a una mala planificación, sobrecostos o decisiones tardías.
+* **Registro de Gastos**
 
-Software de Gestión de Proyectos
-Sistema informático, como MonetIA, diseñado para apoyar la planificación, seguimiento y control financiero de proyectos.
+    Proceso mediante el cual los usuarios ingresan gastos asociados a un proyecto en MonetIA, de forma manual o automática.
 
-Sobrecosto
-Exceso en los gastos reales de un proyecto respecto al presupuesto planificado, que impacta negativamente su rentabilidad.
+* **Rentabilidad del Proyecto**
 
-Visualización Financiera
-Representación gráfica del estado financiero de un proyecto mediante gráficos, indicadores y reportes que facilitan la comprensión y toma de decisiones.
+    Indicador financiero que mide la relación entre los ingresos y los costos de un proyecto, utilizado para evaluar su éxito económico.
+
+* **Riesgo Financiero**
+
+    Posibilidad de que un proyecto incurra en pérdidas económicas debido a una mala planificación, sobrecostos o decisiones tardías.
+
+* **Software de Gestión de Proyectos**
+
+    Sistema informático, como MonetIA, diseñado para apoyar la planificación, seguimiento y control financiero de proyectos.
+
+* **Sobrecosto**
+
+    Exceso en los gastos reales de un proyecto respecto al presupuesto planificado, que impacta negativamente su rentabilidad.
+
+* **Visualización Financiera**
+
+    Representación gráfica del estado financiero de un proyecto mediante gráficos, indicadores y reportes que facilitan la comprensión y toma de decisiones.
 
 
 
