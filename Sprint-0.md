@@ -17,10 +17,9 @@ No solo muestra números: piensa, advierte y recomienda
 ## Público objetivo y contexto
 **1. Usuarios que interactúan con el sistema**
 
-   * *  Usuario principal (por ejemplo un gerente de proyectos.)
-
-    Descripción: Es el usuario que utiliza el sistema para la gestión financiera de los proyectos que maneje.
-    Encargado de Crear, administrar y registrar datos del proyecto en la aplicación, a su vez que recibe alertas, predicciones y recomendaciones de la IA.
+   *  Usuario principal (por ejemplo un gerente de proyectos.)
+      Descripción: Es el usuario que utiliza el sistema para la gestión financiera de los proyectos que maneje.
+      Encargado de Crear, administrar y registrar datos del proyecto en la aplicación, a su vez que recibe alertas, predicciones y recomendaciones de la IA.
 
 
 
