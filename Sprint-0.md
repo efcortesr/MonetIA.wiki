@@ -35,7 +35,7 @@ No solo muestra números: piensa, advierte y recomienda
   * Servicio de Notificaciones
     **Descripción:** Sistema responsable de enviar alertas y notificaciones al usuario.
 
-  *Sistema de Exportación 
+  * Sistema de Exportación 
    **Descripción:** Sistema encargado de la generación y exportación de reportes.
 
 **3. Sistemas de hardware que interactúan con el sistema**
