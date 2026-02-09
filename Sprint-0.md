@@ -27,16 +27,16 @@ No solo muestra números: piensa, advierte y recomienda
     **Descripción:** Componente de inteligencia artificial encargado del análisis de datos y generación de recomendaciones, recibe datos y basado a su historia da recomendación para generar un presupuesto aproximado de los proyectos.
 
   * MonetIA 
-    **Descripción:**Sistema central que gestiona la lógica del negocio relacionada con finanzas y proyectos.
+    **Descripción:** Sistema central que gestiona la lógica del negocio relacionada con finanzas y proyectos.
 
   * Servicio de Autenticación 
    **Descripción:** Sistema encargado de la validación de identidad y control de acceso.
 
   * Servicio de Notificaciones
-    **Descripción:**Sistema responsable de enviar alertas y notificaciones al usuario.
+    **Descripción:** Sistema responsable de enviar alertas y notificaciones al usuario.
 
   *Sistema de Exportación 
-   **Descripción:**Sistema encargado de la generación y exportación de reportes.
+   **Descripción:** Sistema encargado de la generación y exportación de reportes.
 
 **3. Sistemas de hardware que interactúan con el sistema**
 
