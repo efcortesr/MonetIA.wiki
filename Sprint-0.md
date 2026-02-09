@@ -149,6 +149,27 @@ No solo muestra números: piensa, advierte y recomienda
 | RF17 | El sistema debe permitir visualizar indicadores como desviación presupuestaria, porcentaje de ejecución y consumo del presupuesto. |
 
 ## Análisis de la competencia
+1. **Forecast.app**
+
+ * Empresa que la ofrece: Forecast (desarrollada por la compañía Forecast, con sede en Dinamarca).
+
+ * Costo: Planes de suscripción a partir de $6.25 por usuario al mes (con precios personalizados según el tamaño de la empresa; requiere un mínimo de usuarios y cotización para planes enterprise).
+
+ * Factor diferenciador MonetIA se enfoca exclusivamente en la gestión presupuestaria proactiva con IA que genera recomendaciones accionables en lenguaje natural y escenarios "what-if" personalizados, mientras que Forecast integra más ampliamente con la planificación de recursos humanos, lo que puede hacerla menos especializada en predicciones financieras puras para equipos pequeños.
+
+2. **Productive.io**
+
+ * Empresa que la ofrece: Productive (desarrollada por la compañía Productive, con sede en Croacia).
+
+ * Costo: Planes desde $9 por usuario al mes (facturado anualmente para el plan Essential; sube a $24 para Professional y $32 para Ultimate, con descuentos por volumen en empresas de 50+ usuarios).
+
+ * Factor diferenciador de MonetIA. destaca por su IA dedicada a alertas en tiempo real y recomendaciones predictivas basadas en datos históricos del proyecto, con énfasis en simplicidad para pymes, a diferencia de Productive que combina budgeting con módulos de ventas y HR, lo que puede sobrecargar la interfaz para usuarios enfocados solo en finanzas.
+
+3. **Wrike**
+
+ * Empresa que la ofrece: Wrike (desarrollada por la compañía Wrike, ahora parte de Citrix Systems).
+ * Costo: Planes desde $10 por usuario al mes para el plan Team (facturado anualmente; $25 para Business, con mínimo de 5 usuarios en algunos planes).
+ * Factor diferenciador: MonetIAse diferencia al priorizar la IA para análisis financiero profundo y recomendaciones explicables específicas de presupuestos, transformando la herramienta en un asesor proactivo, mientras que Wrike es una plataforma general de gestión de proyectos con AI añadida para riesgos, lo que la hace menos enfocada en la anticipación de problemas puramente presupuestarios.
 
 # Sección 3. User story mapping y backlog del proudcto
 
