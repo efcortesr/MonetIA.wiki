@@ -48,12 +48,12 @@ No solo muestra números: piensa, advierte y recomienda
 
 ## Glosario del términos
 * Alerta Temprana
-
-Notificación generada automáticamente por MonetIA cuando se detecta un riesgo potencial de sobrecosto o desviación presupuestal, permitiendo al equipo tomar acciones preventivas antes de que el problema impacte la rentabilidad del proyecto.
+ 
+ Notificación generada automáticamente por MonetIA cuando se detecta un riesgo potencial de sobrecosto o desviación presupuestal, permitiendo al equipo      tomar acciones preventivas antes de que el problema impacte la rentabilidad del proyecto.
 
 * Análisis Predictivo
 
-Proceso mediante el cual MonetIA utiliza inteligencia artificial y datos históricos para anticipar posibles desviaciones en costos, plazos o presupuestos de un proyecto.
+  Proceso mediante el cual MonetIA utiliza inteligencia artificial y datos históricos para anticipar posibles desviaciones en costos, plazos o presupuestos de un proyecto.
 
 Asistente Inteligente
 Componente del sistema basado en inteligencia artificial que analiza información financiera y operativa para apoyar la toma de decisiones mediante recomendaciones y alertas.
