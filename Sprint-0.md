@@ -196,7 +196,6 @@ El alcance del MVP (Minimum Viable Product) de MonetIA se limita a un conjunto e
 
 
 ## Modelado del dominio
-<img width="1005" height="725" alt="image" src="https://github.com/user-attachments/assets/7658994e-1c82-4094-8afb-a2e763a2c9b8" />
 
 
 ## Descripción de los componentes
