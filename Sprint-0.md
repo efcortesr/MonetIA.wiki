@@ -182,7 +182,7 @@ No solo muestra números: piensa, advierte y recomienda
 # Sección 4. Diseño de la Arquitectura
 
 ## Alcance
-
+El alcance del MVP (Minimum Viable Product) de MonetIA se limita a un conjunto esencial de funcionalidades que validen el núcleo de la propuesta de valor: transformar la gestión presupuestaria de proyectos de reactiva a proactiva mediante IA básica, permitiendo a equipos pequeños (pymes, agencias, startups) anticipar y mitigar riesgos financieros sin complejidad excesiva
 ## Dimensiones del sistema y requisitos no funcionales
 
 ## Modelado del dominio
