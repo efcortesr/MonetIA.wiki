@@ -49,6 +49,45 @@ No solo muestra números: piensa, advierte y recomienda
 
 
 ## Glosario del términos
+ * Asistente Conversacional
+Componente del sistema basado en inteligencia artificial que permite al usuario interactuar con MonetIA mediante lenguaje natural, con el fin de expresar objetivos financieros, realizar consultas y recibir recomendaciones personalizadas.
+* Categoría
+Clasificación semántica asignada a una transacción financiera para facilitar su comprensión y análisis. Ejemplos de categorías son alimentación, vivienda, transporte, deudas, ocio y ahorro.
+* Clasificación Automática
+Proceso mediante el cual el sistema MonetIA utiliza inteligencia artificial para asignar automáticamente una categoría a cada transacción financiera, basándose en su descripción, monto y contexto.
+* Consentimiento
+Autorización explícita otorgada por el usuario para que MonetIA acceda, procese o almacene su información financiera, de acuerdo con principios de privacidad y protección de datos.
+* Documento Financiero
+Archivo digital que contiene información relacionada con movimientos financieros, como extractos bancarios, facturas, recibos, comprobantes de pago o correos de confirmación, a partir del cual el sistema puede extraer transacciones.
+* Extracto Bancario
+Documento emitido por una entidad financiera que resume los movimientos de una cuenta durante un periodo específico, incluyendo ingresos, gastos y saldos.
+* Insight Financiero
+Hallazgo relevante generado por el sistema a partir del análisis de los patrones de gasto e ingreso del usuario, que permite identificar comportamientos financieros significativos o riesgos potenciales.
+* Inteligencia Artificial (IA)
+Conjunto de técnicas computacionales empleadas por MonetIA para procesar documentos, analizar datos financieros, clasificar transacciones y generar recomendaciones personalizadas.
+* Interacción Humano–Computador
+Disciplina que estudia y diseña la comunicación entre usuarios y sistemas informáticos, aplicada en MonetIA para ofrecer una experiencia clara, accesible y centrada en el usuario.
+* Notificación
+Mensaje informativo enviado por el sistema al usuario para comunicar alertas, insights o recordatorios relacionados con su situación financiera o el progreso de sus objetivos.
+* Objetivo Financiero
+Meta definida por el usuario que describe un resultado económico deseado, como pagar deudas, ahorrar una cantidad específica o reducir gastos en una categoría determinada.
+* Plan Financiero
+Conjunto estructurado de acciones progresivas generadas por MonetIA para ayudar al usuario a alcanzar uno o varios objetivos financieros de forma realista y sostenible.
+* Presupuesto
+Límite monetario establecido para una categoría o periodo determinado, utilizado para controlar y comparar los gastos reales frente a lo planificado.
+* Procesamiento de Documentos
+Proceso mediante el cual MonetIA analiza documentos financieros utilizando técnicas como OCR y procesamiento de lenguaje natural para extraer información relevante.
+* Recomendación Financiera
+Sugerencia accionable generada por la demostración de patrones financieros, orientada a mejorar la situación económica del usuario y alineada con sus objetivos.
+* Sesión de Chat
+Espacio temporal de interacción entre el usuario y el asistente conversacional, en el cual se intercambian mensajes relacionados con consultas, objetivos y planes financieros.
+* Transacción
+Registro individual de un movimiento financiero que incluye información como fecha, monto, descripción y tipo (ingreso o gasto).
+* Visualización Financiera
+Representación gráfica de la información económica del usuario, diseñada para facilitar su interpretación mediante gráficos simples, indicadores y resúmenes claros.
+* Zona Horaria
+Configuración que permite al sistema ajustar fechas y periodos financieros de acuerdo con la ubicación temporal del usuario.
+
 
 # Sección 2. Determinación de necesidades
 
