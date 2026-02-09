@@ -47,40 +47,49 @@ No solo muestra números: piensa, advierte y recomienda
 
 
 ## Glosario del términos
-* Alerta Temprana
+* **Alerta Temprana**
  
- Notificación generada automáticamente por MonetIA cuando se detecta un riesgo potencial de sobrecosto o desviación presupuestal, permitiendo al equipo      tomar acciones preventivas antes de que el problema impacte la rentabilidad del proyecto.
+    Notificación generada automáticamente por MonetIA cuando se detecta un riesgo potencial de sobrecosto o desviación presupuestal, permitiendo al equipo      tomar acciones preventivas antes de que el problema impacte la rentabilidad del proyecto.
 
-* Análisis Predictivo
+* **Análisis Predictivo**
 
   Proceso mediante el cual MonetIA utiliza inteligencia artificial y datos históricos para anticipar posibles desviaciones en costos, plazos o presupuestos de un proyecto.
 
-Asistente Inteligente
-Componente del sistema basado en inteligencia artificial que analiza información financiera y operativa para apoyar la toma de decisiones mediante recomendaciones y alertas.
+* **Asistente Inteligente**
 
-Desviación Presupuestal
-Diferencia entre el presupuesto planificado de un proyecto y los gastos reales registrados durante su ejecución.
+    Componente del sistema basado en inteligencia artificial que analiza información financiera y operativa para apoyar la toma de decisiones mediante recomendaciones y alertas.
 
-Equipo de Proyecto
-Conjunto de personas responsables de la planificación, ejecución y control de un proyecto, quienes utilizan MonetIA para supervisar costos y rentabilidad.
+* **Desviación Presupuestal**
 
-Gasto
-Registro financiero asociado a un proyecto que representa una salida de dinero, incluyendo información como monto, fecha, descripción y categoría.
+    Diferencia entre el presupuesto planificado de un proyecto y los gastos reales registrados durante su ejecución.
 
-Inteligencia Artificial (IA)
-Conjunto de técnicas computacionales utilizadas por MonetIA para analizar datos financieros, identificar patrones de gasto, predecir riesgos y generar recomendaciones accionables.
+* **Equipo de Proyecto**
 
-Monitoreo en Tiempo Real
-Capacidad del sistema MonetIA para registrar y analizar gastos conforme ocurren, permitiendo una visualización actualizada del estado financiero del proyecto.
+    Conjunto de personas responsables de la planificación, ejecución y control de un proyecto, quienes utilizan MonetIA para supervisar costos y rentabilidad.
 
-Presupuesto de Proyecto
-Monto de dinero planificado y asignado a un proyecto, definido por categorías o fases, que sirve como referencia para el control financiero.
+* **Gasto**
 
-Predicción de Sobrecostos
-Estimación generada por MonetIA que anticipa la probabilidad de que un proyecto supere su presupuesto, basada en tendencias de gasto y datos históricos.
+    Registro financiero asociado a un proyecto que representa una salida de dinero, incluyendo información como monto, fecha, descripción y categoría.
 
-Proyecto
-Unidad de trabajo gestionada dentro de MonetIA que agrupa presupuestos, gastos, análisis y recomendaciones con el objetivo de controlar la rentabilidad.
+* **Inteligencia Artificial (IA)**
+
+    Conjunto de técnicas computacionales utilizadas por MonetIA para analizar datos financieros, identificar patrones de gasto, predecir riesgos y generar recomendaciones accionables.
+
+* **Monitoreo en Tiempo Real**
+
+    Capacidad del sistema MonetIA para registrar y analizar gastos conforme ocurren, permitiendo una visualización actualizada del estado financiero del proyecto.
+
+* **Presupuesto de Proyecto**
+
+    Monto de dinero planificado y asignado a un proyecto, definido por categorías o fases, que sirve como referencia para el control financiero.
+
+* **Predicción de Sobrecostos**
+
+    Estimación generada por MonetIA que anticipa la probabilidad de que un proyecto supere su presupuesto, basada en tendencias de gasto y datos históricos.
+
+* **Proyecto**
+
+    Unidad de trabajo gestionada dentro de MonetIA que agrupa presupuestos, gastos, análisis y recomendaciones con el objetivo de controlar la rentabilidad.
 
 Pyme
 Pequeña o mediana empresa que utiliza MonetIA para mejorar la gestión financiera de sus proyectos y reducir pérdidas por sobrecostos.
