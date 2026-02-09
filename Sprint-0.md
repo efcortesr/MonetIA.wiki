@@ -1,1 +1,1 @@
-hola
+#Sección 1: Generalidades del proyecto
