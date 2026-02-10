@@ -179,6 +179,7 @@ Hoy gestionas números
 # Sección 3. User story mapping y backlog del proudcto
 
 ## Story mapping
+<img width="5061" height="3424" alt="User story mapping_2026-02-10_01-17-55" src="https://github.com/user-attachments/assets/1a936c11-35da-4d54-9e1a-8339202f20c2" />
 
 ## Backlog 
 
