@@ -189,16 +189,19 @@ Hoy gestionas números
 ## Sprint planning
 Estas son las historias de usuario planteadas para el sprint 1.
 
-| Código | Nombre | Historia de Usuario |
-|------|--------|---------------------|
-| HU2 | Gestión de proyectos | Como gestor de proyectos, quiero crear y administrar proyectos, para organizar y controlar su información financiera. |
-| HU3 | Asignación de presupuesto | Como gestor de proyectos, quiero asignar un presupuesto inicial a cada proyecto, para definir el límite de gasto permitido. |
-| HU4 | Asignación de responsables | Como gestor de proyectos, quiero asignar responsables a los proyectos, para tener claridad sobre quién administra cada uno. |
-| HU5 | Registro de gastos | Como usuario del sistema, quiero registrar los gastos de un proyecto, para llevar un control detallado del uso del presupuesto. |
-| HU7 | Cálculo automático de gastos | Como gestor de proyectos, quiero que el sistema calcule automáticamente el gasto total, para evitar errores manuales. |
-| HU9 | Visualización del saldo disponible | Como gestor de proyectos, quiero visualizar el saldo disponible del proyecto, para tomar decisiones oportunas de gasto. |
-| HU13 | Recomendaciones financieras | Como gestor de proyectos, quiero recibir recomendaciones para optimizar el uso del presupuesto, para mejorar la eficiencia del proyecto. |
-| HU18 | Facilidad de uso | Como usuario no experto, quiero que el sistema sea intuitivo y fácil de usar, para poder manejarlo sin capacitación avanzada. |
+## 🧩 Historias de Usuario – BudgetMind (con Criterios de Aceptación)
+
+| Código | Nombre | Historia de Usuario | Criterios de Aceptación |
+|------|--------|---------------------|------------------------|
+| HU2 | Gestión de proyectos | Como usuario del sistema, quiero crear y administrar proyectos, para organizar y controlar su información financiera. | 1. El sistema permite crear un proyecto con nombre y fechas. <br> 2. El sistema permite editar y eliminar proyectos existentes. <br> 3. Los proyectos creados se visualizan en una lista general. |
+| HU3 | Asignación de presupuesto | Como usuario del sistema, quiero asignar un presupuesto inicial a cada proyecto, para definir el límite de gasto permitido. | 1. El sistema permite ingresar un monto de presupuesto por proyecto. <br> 2. El presupuesto queda asociado correctamente al proyecto. <br> 3. El presupuesto puede ser modificado por el usuario. |
+| HU4 | Asignación de responsables | Como usuario del sistema, quiero asignar responsables a los proyectos, para tener claridad sobre quién administra cada uno. | 1. El sistema permite seleccionar un responsable por proyecto. <br> 2. El responsable asignado se muestra en la información del proyecto. <br> 3. El responsable puede ser actualizado cuando sea necesario. |
+| HU5 | Registro de gastos | Como usuario del sistema, quiero registrar los gastos de un proyecto, para llevar un control detallado del uso del presupuesto. | 1. El sistema permite registrar monto, fecha y categoría del gasto. <br> 2. El gasto queda asociado al proyecto correcto. <br> 3. El gasto registrado se refleja en el total del proyecto. |
+| HU7 | Cálculo automático de gastos | Como usuario del sistema, quiero que el sistema calcule automáticamente el gasto total, para evitar errores manuales. | 1. El sistema suma automáticamente todos los gastos del proyecto. <br> 2. El total se actualiza al agregar o eliminar un gasto. <br> 3. El usuario no necesita realizar cálculos manuales. |
+| HU9 | Visualización del saldo disponible | Como usuario del sistema, quiero visualizar el saldo disponible del proyecto, para tomar decisiones oportunas de gasto. | 1. El sistema muestra el saldo restante del presupuesto. <br> 2. El saldo se actualiza automáticamente con cada gasto. <br> 3. El saldo es visible en la vista principal del proyecto. |
+| HU13 | Recomendaciones financieras | Como usuario del sistema, quiero recibir recomendaciones para optimizar el uso del presupuesto, para mejorar la eficiencia del proyecto. | 1. El sistema analiza los gastos registrados del proyecto. <br> 2. El sistema muestra recomendaciones claras y entendibles. <br> 3. Las recomendaciones se basan en patrones de gasto. |
+| HU18 | Facilidad de uso | Como usuario no experto, quiero que el sistema sea intuitivo y fácil de usar, para poder manejarlo sin capacitación avanzada. | 1. La interfaz es clara y comprensible. <br> 2. Las funciones principales son fáciles de identificar. <br> 3. El usuario puede usar el sistema sin ayuda externa. |
+
 
 # Sección 4. Diseño de la Arquitectura
 
