@@ -237,15 +237,16 @@ El alcance del MVP (Minimum Viable Product) de MonetIA se centra en ofrecer úni
 
 ## Prototipo
 Mock-ups realizado con la ayuda de la inteligencia artificial (Stitch)
+
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/d99f73c7-580a-4274-a199-592949e8cd5e" />
 
-<img width="1600" height="1280" alt="image" src="https://github.com/user-attachments/assets/ea743cdd-9748-4155-8b24-c98bf7888708" />
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/ea743cdd-9748-4155-8b24-c98bf7888708" />
 
-<img width="1561" height="1600" alt="image" src="https://github.com/user-attachments/assets/0c99ab7f-3ad8-48de-8cb4-1d98e8779d2f" />
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/0c99ab7f-3ad8-48de-8cb4-1d98e8779d2f" />
 
-<img width="1600" height="1419" alt="image" src="https://github.com/user-attachments/assets/8608a1b2-67da-48d2-a698-5f11178503d7" />
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/8608a1b2-67da-48d2-a698-5f11178503d7" />
 
-<img width="1600" height="1500" alt="image" src="https://github.com/user-attachments/assets/81e4e4b8-559e-4785-b001-ef557fd0304d" />
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/81e4e4b8-559e-4785-b001-ef557fd0304d" />
 
 
 ## Prueba de prototipo
