@@ -188,6 +188,17 @@ Hoy gestionas números
 
 ## Sprint planning
 
+| Código | Nombre | Historia de Usuario |
+|------|--------|---------------------|
+| HU2 | Gestión de proyectos | Como gestor de proyectos, quiero crear y administrar proyectos, para organizar y controlar su información financiera. |
+| HU3 | Asignación de presupuesto | Como gestor de proyectos, quiero asignar un presupuesto inicial a cada proyecto, para definir el límite de gasto permitido. |
+| HU4 | Asignación de responsables | Como gestor de proyectos, quiero asignar responsables a los proyectos, para tener claridad sobre quién administra cada uno. |
+| HU5 | Registro de gastos | Como usuario del sistema, quiero registrar los gastos de un proyecto, para llevar un control detallado del uso del presupuesto. |
+| HU7 | Cálculo automático de gastos | Como gestor de proyectos, quiero que el sistema calcule automáticamente el gasto total, para evitar errores manuales. |
+| HU9 | Visualización del saldo disponible | Como gestor de proyectos, quiero visualizar el saldo disponible del proyecto, para tomar decisiones oportunas de gasto. |
+| HU13 | Recomendaciones financieras | Como gestor de proyectos, quiero recibir recomendaciones para optimizar el uso del presupuesto, para mejorar la eficiencia del proyecto. |
+| HU18 | Facilidad de uso | Como usuario no experto, quiero que el sistema sea intuitivo y fácil de usar, para poder manejarlo sin capacitación avanzada. |
+
 # Sección 4. Diseño de la Arquitectura
 
 ## Alcance
