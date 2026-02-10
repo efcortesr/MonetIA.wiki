@@ -202,7 +202,7 @@ Hoy gestionas números
 # Sección 4. Diseño de la Arquitectura
 
 ## Alcance
-El alcance del MVP (Minimum Viable Product) de MonetIA se limita a un conjunto esencial de funcionalidades que validen el núcleo de la propuesta de valor: transformar la gestión presupuestaria de proyectos de reactiva a proactiva mediante IA básica, permitiendo a equipos pequeños (pymes, agencias, startups) anticipar y mitigar riesgos financieros sin complejidad excesiva.
+El alcance del MVP (Minimum Viable Product) de MonetIA se centra en ofrecer únicamente las funcionalidades esenciales que permitan validar la propuesta de valor del sistema. Este MVP busca mejorar la gestión presupuestaria de proyectos, pasando de un enfoque reactivo a uno proactivo mediante el uso de inteligencia artificial básica. La solución está dirigida a equipos pequeños, como pymes, agencias y startups, y les permite anticipar y reducir riesgos financieros de forma sencilla, sin agregar complejidad innecesaria.
 
 ## Dimensiones del sistema y requisitos no funcionales
 
@@ -216,6 +216,7 @@ El alcance del MVP (Minimum Viable Product) de MonetIA se limita a un conjunto e
 
 
 ## Modelado del dominio
+
 ![Diagrama de clases](https://github.com/user-attachments/assets/75b04dca-29af-4032-a8d6-101cc70d8c99)
 
 
@@ -226,6 +227,17 @@ El alcance del MVP (Minimum Viable Product) de MonetIA se limita a un conjunto e
 # Sección 5. Diseño del interfaces
 
 ## Prototipo
+Mock-ups realizado con la ayuda de la inteligencia artificial (Stitch)
+<img width="495" height="395" alt="image" src="https://github.com/user-attachments/assets/adea02ce-6ffc-4d93-93aa-5a82d03dd849" />
+
+<img width="545" height="436" alt="image" src="https://github.com/user-attachments/assets/382d0396-de1f-477e-a88d-ab445a0e035c" />
+
+<img width="536" height="550" alt="image" src="https://github.com/user-attachments/assets/bf20e362-25fa-4f90-95aa-4e43190ed047" />
+
+<img width="545" height="483" alt="image" src="https://github.com/user-attachments/assets/0fcbe5a8-584e-4b2b-9061-e23375da8cdc" />
+
+<img width="560" height="527" alt="image" src="https://github.com/user-attachments/assets/9b50df01-4d01-4e03-8e09-d1b618e9f528" />
+
 
 ## Prueba de prototipo
 
