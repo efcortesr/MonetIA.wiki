@@ -187,6 +187,7 @@ Hoy gestionas números
 
 
 ## Sprint planning
+Estas son las historias de usuario planteadas para el sprint 1.
 
 | Código | Nombre | Historia de Usuario |
 |------|--------|---------------------|
