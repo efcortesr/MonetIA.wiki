@@ -227,6 +227,8 @@ El alcance del MVP (Minimum Viable Product) de MonetIA se centra en ofrecer úni
 ## Descripción de los componentes
 
 ## Diagrama de componentes del sistema
+<img width="8192" height="3254" alt="Diagrama Componentes" src="https://github.com/user-attachments/assets/3906bbbc-9ce2-4d0b-83d5-52ecd910b132" />
+
 
 # Sección 5. Diseño del interfaces
 
