@@ -252,6 +252,7 @@ Mock-ups realizado con la ayuda de la inteligencia artificial (Stitch)
 ## Prueba de prototipo
 
 --
+
 [Volver a Home](https://github.com/efcortesr/MonetIA/wiki)
 
 
