@@ -3,7 +3,7 @@
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             | Estructurar la idea de proyecto, definir primeros requisitos, identificar problematica                                 |  Ninguno                          | terminar de definir los requisitos y empezar a construir diagramas                                    |
-| **Samuel Arango**               |                                  |                            |                                        |                                                     
+| **Samuel Arango**               | Hola                                 |                            |                                        |                                                     
 | **Sara Hurtado**                |                                  |                            |                                        |
 
 # Weekly 2 (9-02-2026)
