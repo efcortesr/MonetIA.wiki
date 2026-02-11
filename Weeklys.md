@@ -10,9 +10,7 @@
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             | Elaborar diagrama de casos de uso, diagrama de componentes y alistar el documento del sprint 0                                 |  recordar como se hacia cada diagrama                          |   entregar el documento del sprint 0                                     |
-| **Samuel Arango**               | Realizar el diagrama de clases, reunirse con la PO  y comentarle de algunos cambios mayoritarios que se realizaron y realizar un prototipo del diseño.                                |Cambios respecto al desarrollo y enfoque de monetIA, pasa de ser un asesor financiero personal, a ser un asesor financiero para el desarrollo de proyectos de equipos de desarrollo de software.                            |Empezar con la construcción raíz y carpetas del proyecto, reunión con la PO.
-                                     |                                                     
-| **Sara Hurtado**                |                                  |                            |                                        |
+| **Samuel Arango**               | Realizar el diagrama de clases, reunirse con la PO  y comentarle de algunos cambios mayoritarios que se realizaron y realizar un prototipo del diseño.                                |Cambios respecto al desarrollo y enfoque de monetIA, pasa de ser un asesor financiero personal, a ser un asesor financiero para el desarrollo de proyectos de equipos de desarrollo de software.                            |Empezar con la construcción raíz y carpetas del proyecto, reunión con la PO. | **Sara Hurtado**                |                                  |                            |                                        |
 
 # Weekly 3 (2-02-2026)
 
