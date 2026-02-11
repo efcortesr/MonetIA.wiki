@@ -220,8 +220,8 @@ El alcance del MVP (Minimum Viable Product) de MonetIA se centra en ofrecer úni
 
 
 ## Modelado del dominio
+<img width="609" height="720" alt="MonetIA Presupuesto Flow-2026-02-11-020531" src="https://github.com/user-attachments/assets/cae3b2a8-7bb4-49b1-8df7-71356a47d757" />
 
-![Diagrama de clases](https://github.com/user-attachments/assets/75b04dca-29af-4032-a8d6-101cc70d8c99)
 
 
 ## Descripción de los componentes
