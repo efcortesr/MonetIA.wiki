@@ -3,7 +3,7 @@
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             | Estructurar la idea de proyecto, definir primeros requisitos, identificar problematica                                 |  Ninguno                          | terminar de definir los requisitos y empezar a construir diagramas                                    |
-| **Samuel Arango**               | Se definió claramente la idea del proyecto, se escogió el nombre de MonetIA.                                |                            |                                        |                                                     
+| **Samuel Arango**               | Se definió claramente la idea del proyecto, se escogió el nombre de MonetIA.                                |   Por el momento, ninguno                         |            Empezar a diligenciar el repositorio, establecer contacto con Ángela (Product Owner)              |                                                     
 | **Sara Hurtado**                |                                  |                            |                                        |
 
 # Weekly 2 (9-02-2026)
