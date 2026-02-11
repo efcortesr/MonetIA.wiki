@@ -377,12 +377,12 @@ Se realizó su diseño interactivo en lovable.
 
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/8608a1b2-67da-48d2-a698-5f11178503d7" />
 
-<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/81e4e4b8-559e-4785-b001-ef557fd0304d" />
 
 
 ## Prueba de prototipo
 
 
+---
 
 [Volver a Home](https://github.com/efcortesr/MonetIA/wiki)
 
