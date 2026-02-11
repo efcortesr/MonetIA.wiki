@@ -225,7 +225,135 @@ El alcance del MVP (Minimum Viable Product) de MonetIA se centra en ofrecer úni
 
 
 ## Descripción de los componentes
+📊 ARQUITECTURA GENERAL
 
+┌─────────────────────────────────────┐
+│   FRONTEND (React + TypeScript)     │
+└─────────────────────────────────────┘
+              ↓ ↑ REST API
+┌─────────────────────────────────────┐
+│   BACKEND (NestJS + TypeScript)     │
+└─────────────────────────────────────┘
+              ↓ ↑
+┌─────────────────────────────────────┐
+│  BASE DE DATOS (PostgreSQL + Redis) │
+└─────────────────────────────────────┘
+              ↓ ↑
+┌─────────────────────────────────────┐
+│   SERVICIOS EXTERNOS (IA, Storage)  │
+└─────────────────────────────────────┘
+
+Descripción de los componentes
+Componentes del Sistema MonetIA
+El sistema MonetIA está compuesto por módulos especializados que interactúan entre sí para proporcionar una solución completa de gestión presupuestaria con inteligencia artificial. A continuación se describen los componentes principales:
+1. Módulo de Autenticación
+
+Función: Gestionar el acceso seguro al sistema
+Responsabilidades: Registro de usuarios, inicio de sesión, recuperación de contraseña, gestión de sesiones
+Tecnología: JWT (JSON Web Tokens), bcrypt para encriptación de contraseñas
+Interfaces: Formularios de login/registro, perfil de usuario
+
+2. Módulo de Gestión de Proyectos
+
+Función: Administrar el ciclo de vida de los proyectos
+Responsabilidades: Creación de proyectos, asignación de presupuestos, definición de responsables, edición y eliminación
+Tecnología: React para frontend, NestJS + Prisma para backend
+Interfaces: Listado de proyectos, formulario de creación/edición, vista detallada
+
+3. Módulo de Registro de Gastos
+
+Función: Controlar los gastos asociados a cada proyecto
+Responsabilidades: Registro de gastos con monto, fecha, categoría y descripción; carga de comprobantes; aprobación/rechazo de gastos
+Tecnología: Multer para subida de archivos, Supabase Storage para almacenamiento
+Interfaces: Formulario de registro, lista de gastos, visualización de comprobantes
+
+4. Módulo de Categorización
+
+Función: Clasificar los gastos en categorías predefinidas
+Responsabilidades: Gestión de categorías (Personal, Materiales, Equipamiento, Servicios, etc.)
+Tecnología: Base de datos PostgreSQL con catálogo de categorías
+Interfaces: Selector de categorías en formularios, gestión de categorías
+
+5. Módulo de Cálculos Financieros
+
+Función: Realizar cálculos automáticos sobre presupuestos y gastos
+Responsabilidades: Cálculo de gasto total, comparación presupuesto vs. real, cálculo de saldo disponible, porcentaje de ejecución
+Tecnología: Lógica de negocio en servicios backend (NestJS), caché en Redis
+Fórmulas clave:
+
+  Gasto Total = SUM(expenses.amount WHERE status = 'approved')
+  Saldo Disponible = budget - Gasto Total
+  % Ejecución = (Gasto Total / budget) * 100
+6. Módulo de Alertas Tempranas
+
+Función: Detectar y notificar sobrecostos potenciales
+Responsabilidades: Evaluación de umbrales presupuestarios, generación de alertas, envío de notificaciones por email
+Tecnología: @nestjs/schedule para tareas programadas, Resend para emails
+Lógica de umbrales:
+
+  80-90% ejecución → Alerta WARNING (amarilla)
+  90-100% ejecución → Alerta CRITICAL (naranja)
+  >100% ejecución → Alerta URGENT (roja)
+7. Módulo de Inteligencia Artificial
+
+Función: Proporcionar análisis predictivo y recomendaciones
+Responsabilidades:
+
+Análisis de historial de gastos
+Predicción de desviaciones presupuestarias
+Generación de recomendaciones accionables
+Asistente conversacional para consultas
+
+
+Tecnología: OpenAI API (GPT-4o), WebSockets para chat en tiempo real
+Características:
+
+Predicción de probabilidad de sobrecosto (0-100%)
+Estimación de fecha de agotamiento de presupuesto
+Recomendaciones priorizadas por impacto
+Chat interactivo para consultas financieras
+
+
+
+8. Módulo de Reportes y Exportación
+
+Función: Generar reportes financieros en múltiples formatos
+Responsabilidades: Generación de reportes PDF y Excel, agregación de datos, aplicación de plantillas
+Tecnología: Puppeteer para PDF, ExcelJS para hojas de cálculo, Bull Queue para procesamiento asíncrono
+Tipos de reportes:
+
+Resumen ejecutivo
+Detalle de gastos
+Análisis presupuestario
+Reporte de predicciones
+
+
+
+9. Módulo de Dashboards Interactivos
+
+Función: Visualizar información financiera de forma gráfica
+Responsabilidades: Mostrar KPIs, gráficos de tendencias, comparativas, indicadores de desviación
+Tecnología: Recharts para gráficos, Tailwind CSS para diseño responsivo
+Visualizaciones:
+
+Gráficos de línea (tendencias de gasto)
+Gráficos circulares (distribución por categoría)
+Tarjetas KPI (métricas clave)
+Indicadores de progreso presupuestario
+
+
+
+10. Módulo de Notificaciones
+
+Función: Comunicar eventos importantes a los usuarios
+Responsabilidades: Notificaciones en app, emails transaccionales, notificaciones push (futuro)
+Tecnología: Resend para emails, Firebase FCM para push
+Eventos notificables:
+
+Alertas de sobrecosto
+Aprobación/rechazo de gastos
+Actualizaciones de proyecto
+Mensajes del sistema
 ## Diagrama de componentes del sistema
 <img src="https://github.com/user-attachments/assets/3906bbbc-9ce2-4d0b-83d5-52ecd910b132"
      alt="Diagrama Componentes"
