@@ -4,7 +4,7 @@
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             | Estructurar la idea de proyecto, definir primeros requisitos, identificar problematica                                 |  Ninguno                          | terminar de definir los requisitos y empezar a construir diagramas                                    |
 | **Samuel Arango**               | Se definió claramente la idea del proyecto, se escogió el nombre de MonetIA.                                |   Por el momento, ninguno                         |            Empezar a diligenciar el repositorio, establecer contacto con Ángela (Product Owner)            
-| **Sara Hurtado**                |                                  |                            |                                        |
+| **Sara Hurtado**                | Se estructuro el proyecto y se empezaron a definir los requisitos y las HU                                 |  Ninguno                          | Avanzar en e backlog y en el contenido del Sprint 0                                         |
 
 # Weekly 2 (9-02-2026)
 
