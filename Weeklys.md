@@ -14,7 +14,7 @@
 | **Samuel Arango**               | Realizar el diagrama de clases, reunirse con la PO  y comentarle de algunos cambios mayoritarios que se realizaron y realizar un prototipo del diseño.                                |Cambios respecto al desarrollo y enfoque de monetIA, pasa de ser un asesor financiero personal, a ser un asesor financiero para el desarrollo de proyectos de equipos de desarrollo de software.                            |Empezar con la construcción raíz y carpetas del proyecto, reunión con la PO 
 |**Sara Hurtado**                |  Se terminaron las historias de usuario y descripciones de los diferentes diagramas  |          Tuvimos un cambio de enfoque del proyecto                  |         entrega del sprint 0                               |
 
-# Weekly 3 (2-02-2026)
+# Weekly 3 (16-02-2026)
 
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
