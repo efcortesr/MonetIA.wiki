@@ -225,23 +225,15 @@ El alcance del MVP (Minimum Viable Product) de MonetIA se centra en ofrecer úni
 
 
 ## Descripción de los componentes
-📊 ARQUITECTURA GENERAL
+ ARQUITECTURA GENERAL
 
-┌─────────────────────────────────────┐
-│   FRONTEND (React + TypeScript)     │
-└─────────────────────────────────────┘
-              ↓ ↑ REST API
-┌─────────────────────────────────────┐
-│   BACKEND (NestJS + TypeScript)     │
-└─────────────────────────────────────┘
-              ↓ ↑
-┌─────────────────────────────────────┐
-│  BASE DE DATOS (PostgreSQL + Redis) │
-└─────────────────────────────────────┘
-              ↓ ↑
-┌─────────────────────────────────────┐
-│   SERVICIOS EXTERNOS (IA, Storage)  │
-└─────────────────────────────────────┘
+```mermaid
+flowchart TD
+    A[Frontend<br/>React + TypeScript] <--> B[Backend<br/>NestJS + TypeScript]
+    B <--> C[Base de Datos<br/>PostgreSQL + Redis]
+    B <--> D[Servicios Externos<br/>IA + Storage]
+```
+
 
 Descripción de los componentes
 Componentes del Sistema MonetIA
@@ -380,6 +372,11 @@ Se realizó su diseño interactivo en lovable.
 
 
 ## Prueba de prototipo
+Se adjunta evidencia de reunión realizada con la PO.
+
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/c53eba4c-8a35-4b9a-b58f-b8b252fa405c" />
+
 
 
 ---
