@@ -8,7 +8,7 @@
 **Reportes**
 --
 1. [Reuniones Semanales](https://github.com/efcortesr/MonetIA/wiki/Weeklys)
-2. Retrospectiva
+2. [Retrospectiva](https://github.com/efcortesr/MonetIA/wiki/Retrospectivas#retrospectiva-1)
 
 **Actividades**
 --
