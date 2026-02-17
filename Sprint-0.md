@@ -189,7 +189,7 @@ Hoy gestionas números
 ## Sprint planning
 Estas son las historias de usuario planteadas para el sprint 1.
 
-## 🧩 Historias de Usuario – BudgetMind (con Criterios de Aceptación)
+##  Historias de Usuario 
 
 | Código | Nombre | Historia de Usuario | Criterios de Aceptación |
 |------|--------|---------------------|------------------------|
