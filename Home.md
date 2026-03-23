@@ -1,7 +1,7 @@
 **Sprint**
 --
 1. [Sprint 0](https://github.com/efcortesr/MonetIA/wiki/Sprint-0)
-2. Sprint 1
+2. Sprint 1 (https://github.com/efcortesr/MonetIA/wiki/Sprint-1)
 3. Sprint 2
 4. Sprint 3
 
