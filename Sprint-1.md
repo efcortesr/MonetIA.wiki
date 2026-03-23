@@ -26,8 +26,29 @@ Buscamos un perfil de lideres o gestores de proyectos donde identificamos que es
 # Sección 3: Producto o Servicio
 
 ## Descripción del Producto / Servicio 
-## Propuesta de Valor 
+MonetIA es una aplicación web diseñada para apoyar a equipos de desarrollo de software en la gestión financiera de sus proyectos. La plataforma permite planificar presupuestos desde el inicio del proyecto, registrar gastos en tiempo real y monitorear el estado financiero de forma clara y centralizada. A diferencia de herramientas tradicionales que solo almacenan información, MonetIA integra inteligencia artificial para analizar el comportamiento financiero del proyecto. A partir de datos como presupuesto, gastos registrados, categorías y roles del equipo, el sistema identifica patrones, detecta riesgos financieros y genera recomendaciones accionables que ayudan a optimizar el uso de los recursos. 
 
+Dentro de sus principales funcionalidades se encuentran: 
+
+* Creación y gestión de proyectos con presupuesto definido. 
+* Registro de gastos asociados a cada proyecto. 
+* Clasificación de gastos por categorías. 
+* Visualización del estado financiero del proyecto. 
+* Generación automática de recomendaciones inteligentes basadas en IA. 
+* Vista global de recomendaciones y vista específica por proyecto. 
+
+## Propuesta de Valor 
+La propuesta de valor de MonetIA es bastante  clara, ayudar a los equipos de desarrollo a gestionar mejor sus finanzas mediante el uso de inteligencia artificial, convirtiendo datos complejos en recomendaciones simples y accionables para cuidar su presupuesto, y a diferencia de otras herramientas que solo muestran información (gráficos incomprensibles y desordenados), MonetIA analiza el estado financiero del proyecto y sugiere acciones concretas para optimizar el presupuesto y evitar problemas futuros. 
+
+Algunos de los beneficios clave para el cliente son:
+
+* Una mejor toma de decisiones gracias a recomendaciones claras. 
+* La prevención de sobrecostos y desviaciones del presupuesto. 
+* Optimización del uso de recursos financieros. 
+* Ahorro de tiempo al automatizar el análisis de gastos. 
+* Mayor visibilidad y control sobre el estado del proyecto. 
+
+De esta forma, MonetIA no solo gestiona información, sino que aporta valor real al facilitar la toma de decisiones y mejorar la eficiencia financiera del proyecto. 
 # Diseños de casos de Pruebas Funcionales
 
 ## Casos de Pruebas
