@@ -39,8 +39,8 @@ Buscamos un perfil de lideres o gestores de proyectos donde identificamos que es
 ## Estándares de nombramiento
 
 ## Análisis estático de código 
-Para el análisis estático de código en el proyecto se seleccionó la herramienta SonarQube.
-La escogimos por que consideramos que es una plataforma que permite identificar errores, vulnerabilidades de seguridad, duplicación de código y problemas de mantenibilidad en múltiples lenguajes de programación. Consideramos q era la adecuada para la arquitectura de nuestro proyecto (backend y frontend), la detección temprana de errores y clasificación de estos, su fácil integración con la nube, la visualización clara de métricas, como cobertura, deuda técnica y bugs y además que para usarla simplemente había que importar el proyecto desde GitHub a esta herramienta para que el proyecto fuera analizado.
+Para el análisis estático del código en el proyecto se seleccionó la herramienta SonarQube.
+La escogimos por que es una plataforma que permite identificar errores, vulnerabilidades de seguridad, duplicación de código y problemas de mantenibilidad en múltiples lenguajes de programación. Consideramos q era la adecuada para la arquitectura de nuestro proyecto (backend y frontend), la detección temprana de errores y clasificación de estos, su fácil integración con la nube, la visualización clara de métricas, como cobertura, deuda técnica y bugs y además que para usarla simplemente había que importar el proyecto desde GitHub a esta herramienta para que el proyecto fuera analizado.
 
 
 ## Extras
@@ -51,6 +51,8 @@ La escogimos por que consideramos que es una plataforma que permite identificar 
 Todas las historias de usuario planeadas para el Sprint 1 fueron realizadas correctamente para el MVP del proyecto.
 
 ## Gestión Técnica del Desarrollo
+Se están usando herramientas de desarrollo como git para el tema de los commits y ramas de trabajo, GitHub como para alojar el repositorio, venv (entorno virtual) que nos permite aislar las dependencias de otros proyectos, pip + requirements.txt que contiene (Django, djangorestframework,  django-cors-headers, django-environ, npm), npm + package.json, typescript y el uso de la Api de Gemini para las recomendaciones inteligentes con IA.
+El repositorio contiene todo el código de desarrollo del Sprint 1 correspondiente al MVP junto con algunas simulaciones para la visualización de la ideas de páginas (utilices para mostrarle al cliente).
 
 
 
