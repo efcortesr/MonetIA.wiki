@@ -21,3 +21,51 @@
 | **Emmanuel Cortés**             |                                  |                            |                                        |
 | **Samuel Arango**               |                                  |                            |                                        |                                                     
 | **Sara Hurtado**                |                                  |                            |                                        |
+
+# Weekly 4 (23-02-2026)
+
+| **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
+|---------------------------------|----------------------------------|----------------------------|----------------------------------------|
+| **Emmanuel Cortés**             |                                  |                            |                                        |
+| **Samuel Arango**               |                                  |                            |                                        |                                                     
+| **Sara Hurtado**                |                                  |                            |                                        |
+
+# Weekly 5 (16-02-2026)
+
+| **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
+|---------------------------------|----------------------------------|----------------------------|----------------------------------------|
+| **Emmanuel Cortés**             |                                  |                            |                                        |
+| **Samuel Arango**               |                                  |                            |                                        |                                                     
+| **Sara Hurtado**                |                                  |                            |                                        |
+
+# Weekly 6 (02-03-2026)
+
+| **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
+|---------------------------------|----------------------------------|----------------------------|----------------------------------------|
+| **Emmanuel Cortés**             |                                  |                            |                                        |
+| **Samuel Arango**               |                                  |                            |                                        |                                                     
+| **Sara Hurtado**                |                                  |                            |                                        |
+
+# Weekly 7 (09-03-2026)
+
+| **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
+|---------------------------------|----------------------------------|----------------------------|----------------------------------------|
+| **Emmanuel Cortés**             |                                  |                            |                                        |
+| **Samuel Arango**               |                                  |                            |                                        |                                                     
+| **Sara Hurtado**                |                                  |                            |                                        |
+
+# Weekly 8 (16-03-2026)
+
+| **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
+|---------------------------------|----------------------------------|----------------------------|----------------------------------------|
+| **Emmanuel Cortés**             |                                  |                            |                                        |
+| **Samuel Arango**               |                                  |                            |                                        |                                                     
+| **Sara Hurtado**                |                                  |                            |                                        |
+
+# Weekly 9 (23-03-2026)
+
+| **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
+|---------------------------------|----------------------------------|----------------------------|----------------------------------------|
+| **Emmanuel Cortés**             |                                  |                            |                                        |
+| **Samuel Arango**               |                                  |                            |                                        |                                                     
+| **Sara Hurtado**                |                                  |                            |                                        |
