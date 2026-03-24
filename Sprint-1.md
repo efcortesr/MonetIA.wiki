@@ -665,7 +665,7 @@ Estos resultados evidencian que los casos de prueba no solo fueron diseñados, s
 
 A partir de la ejecución de los casos de prueba y del análisis técnico, se identificaron los siguientes errores y riesgos: 
 
-1. Problemas de rendimiento y experiencia de usuario (Frontend) 
+**1. Problemas de rendimiento y experiencia de usuario (Frontend)** 
 
 **Bloqueo de la interfaz en la vista de recomendaciones:** 
 Los componentes de recomendaciones funcionan como Server Components asíncronos. Debido a que la generación de recomendaciones mediante IA puede tardar entre 3 y 8 segundos, la interfaz no muestra retroalimentación durante ese tiempo, generando la percepción de que la aplicación se ha detenido.  
@@ -673,7 +673,7 @@ Los componentes de recomendaciones funcionan como Server Components asíncronos.
 **Problemas de cache en navegación:** 
 Al navegar entre vistas, el sistema puede mostrar recomendaciones desactualizadas debido al uso de caché del lado del cliente, especialmente al regresar a una vista previa después de modificar datos.  
 
-2. Riesgos en backend y consumo de API 
+**2. Riesgos en backend y consumo de API** 
 
 **Posibles timeouts en el servidor:** 
 La llamada al servicio de inteligencia artificial es síncrona. Si el proveedor externo (Gemini) tarda demasiado en responder, el servidor puede superar los límites de tiempo y generar errores de tipo 504 (Gateway Timeout).  
@@ -681,7 +681,7 @@ La llamada al servicio de inteligencia artificial es síncrona. Si el proveedor 
 **Condiciones de carrera en base de datos:** 
 El proceso de generación de recomendaciones elimina y vuelve a crear registros. Si múltiples solicitudes se ejecutan simultáneamente, se pueden generar inconsistencias como duplicados o pérdida de datos.  
 
-3. Problemas de seguridad y casos límite 
+**3. Problemas de seguridad y casos límite** 
 
 **Riesgo de acceso no autorizado a datos:** 
 Se identificó que, en modo desarrollo, es posible consultar información de todos los proyectos sin autenticación estricta. Esto podría generar exposición de datos sensibles si no se corrige en producción.  
@@ -692,7 +692,7 @@ El nombre del proyecto se envía directamente al modelo de inteligencia artifici
 **Problemas de escalabilidad en consultas:** 
 El cálculo de métricas se realiza cargando todos los gastos en memoria. En proyectos con gran volumen de datos, esto podría afectar el rendimiento del sistema.  
 
-4. Problemas funcionales y de validación de datos 
+**4. Problemas funcionales y de validación de datos** 
 
 **Fechas incoherentes en proyectos:** 
 Actualmente es posible crear proyectos con fechas en el pasado o con duraciones excesivas. No existe validación que impida definir fechas anteriores a la actual ni límites razonables para la duración (por ejemplo, más de 20 años).  
