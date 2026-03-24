@@ -49,6 +49,7 @@ Algunos de los beneficios clave para el cliente son:
 * Mayor visibilidad y control sobre el estado del proyecto. 
 
 De esta forma, MonetIA no solo gestiona información, sino que aporta valor real al facilitar la toma de decisiones y mejorar la eficiencia financiera del proyecto. 
+
 # Diseños de casos de Pruebas Funcionales
 
 ## Casos de Pruebas
@@ -63,8 +64,10 @@ De esta forma, MonetIA no solo gestiona información, sino que aporta valor real
 Para el análisis estático del código en el proyecto se seleccionó la herramienta SonarQube.
 La escogimos por que es una plataforma que permite identificar errores, vulnerabilidades de seguridad, duplicación de código y problemas de mantenibilidad en múltiples lenguajes de programación. Consideramos q era la adecuada para la arquitectura de nuestro proyecto (backend y frontend), la detección temprana de errores y clasificación de estos, su fácil integración con la nube, la visualización clara de métricas, como cobertura, deuda técnica y bugs y además que para usarla simplemente había que importar el proyecto desde GitHub a esta herramienta para que el proyecto fuera analizado.
 
+<img src="https://github.com/user-attachments/assets/e8df832a-bdc1-4145-be2e-08f5c0e60989" width="600"/>
 
-## Extras
+<img src="https://github.com/user-attachments/assets/d86ffbbb-0cb8-4c56-975b-5bf2ac997a5b" width="600"/>
+
 
 # Sección 5: Desarrollo código Sprint 1
 
