@@ -705,6 +705,7 @@ La pantalla de recomendaciones resulta ambigua, ya que no siempre es claro el or
 
 **Formato de valores numéricos en gastos:** 
 Los montos se muestran como números continuos sin separadores de miles, lo que dificulta la lectura y comprensión de las cifras por parte del usuario 
+<img width="930" height="579" alt="image" src="https://github.com/user-attachments/assets/e85d46fe-14d6-451e-bf62-8f9f06ecc68c" />
 
 ## Conexión HU-CP-Errores 
 
@@ -765,6 +766,7 @@ El caso de prueba valida el cálculo del total, y el análisis de su ejecución 
 
 **Error identificado:** 
 No existe una definición clara de la moneda utilizada (pesos o dólares), lo que puede generar confusión en la interpretación del saldo mostrado. 
+<img width="1335" height="826" alt="image" src="https://github.com/user-attachments/assets/2c42baf7-e61b-479f-bc05-f016499b8c57" />
 
 **Relación:** 
 El caso de prueba valida la visualización del saldo, y al ejecutarlo se detecta la falta de claridad en la unidad monetaria. 
