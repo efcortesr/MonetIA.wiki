@@ -724,6 +724,9 @@ A continuación, se presentan algunos ejemplos de esta relación:
 **Error identificado:** 
 El sistema permite crear proyectos con fechas incoherentes, como fechas en el pasado o con duraciones excesivas (superiores a 20 años), lo que afecta la lógica del negocio. 
 
+<img width="1600" height="376" alt="image" src="https://github.com/user-attachments/assets/9a455091-25d3-407e-adcb-8abe379b17c0" />
+
+
 **Relación:** 
 El caso de prueba valida la creación de proyectos, y al ejecutarlo se detecta la ausencia de validaciones sobre fechas, evidenciando el error. 
 
@@ -737,6 +740,7 @@ El caso de prueba valida la creación de proyectos, y al ejecutarlo se detecta l
 
 **Error identificado:** 
 Los valores numéricos no cuentan con separadores de miles, lo que dificulta la lectura y comprensión de los montos por parte del usuario. 
+<img width="930" height="579" alt="image" src="https://github.com/user-attachments/assets/5a11f263-d85b-4424-aa87-17f69d2c2b6f" />
 
 **Relación:** 
 Al ejecutar el caso de prueba de registro de gastos, se evidencian problemas de usabilidad en la visualización de la información. 
@@ -766,7 +770,8 @@ El caso de prueba valida el cálculo del total, y el análisis de su ejecución 
 
 **Error identificado:** 
 No existe una definición clara de la moneda utilizada (pesos o dólares), lo que puede generar confusión en la interpretación del saldo mostrado. 
-<img width="1335" height="826" alt="image" src="https://github.com/user-attachments/assets/2c42baf7-e61b-479f-bc05-f016499b8c57" />
+<img width="979" height="299" alt="image" src="https://github.com/user-attachments/assets/6010bccd-aab0-4211-bb13-d8193ad4cffe" />
+
 
 **Relación:** 
 El caso de prueba valida la visualización del saldo, y al ejecutarlo se detecta la falta de claridad en la unidad monetaria. 
