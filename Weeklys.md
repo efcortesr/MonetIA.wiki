@@ -51,7 +51,7 @@
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |  desarrollar los requisitos que se me encargaron                           |      Ninguno                      | implementar pruebas al desarrollo hecho                                       |
-| **Samuel Arango**               |                                  |                            |                                        |                                                     
+| **Samuel Arango**               |Preparar documento de la entrega del sprint 1, revisar avances de los demas miembros del equipo y adelantar pruebas                                  |   Ninguno                         | Continuar la documentación y adaptarla al sprint                                       |                                                     
 | **Sara Hurtado**                |                                  |                            |                                        |
 
 # Weekly 8 (16-03-2026)
