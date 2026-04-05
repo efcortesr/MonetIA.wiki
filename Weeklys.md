@@ -67,5 +67,5 @@
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |    Realizar entrega del sprint 1                              |    Ninguno                        | Planear el sprint 2                                       |
-| **Samuel Arango**               |                                  |                            |                                        |                                                     
+| **Samuel Arango**               |Finalización del sistema de recomendaciones, corrección de errores críticos y apoyo en la documentación del Sprint 1.                                  |   Ajustes finales en integración backend-frontend.                         |    Planificar mejoras del sistema y optimización para el Sprint 2.                                    |                                                     
 | **Sara Hurtado**                |                                  |                            |                                        |
