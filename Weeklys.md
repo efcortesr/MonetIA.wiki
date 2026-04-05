@@ -18,7 +18,7 @@
 
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
-| **Emmanuel Cortés**             |                                  |                            |                                        |
+| **Emmanuel Cortés**             |  Planeacion del siguiente sprint                                |      ninguno                      |   Designar cada uno de los requisitos a llevar para este sprint a los integrantes del equipo                                     |
 | **Samuel Arango**               |                                  |                            |                                        |                                                     
 | **Sara Hurtado**                |                                  |                            |                                        |
 
@@ -26,7 +26,7 @@
 
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
-| **Emmanuel Cortés**             |                                  |                            |                                        |
+| **Emmanuel Cortés**             |  Designar cada uno de los requisitos a llevar para este sprint a los integrantes del equipo                                |      Ninguno                      |   Empezar a desarrollar los requisitos que se me encargaron                                     |
 | **Samuel Arango**               |                                  |                            |                                        |                                                     
 | **Sara Hurtado**                |                                  |                            |                                        |
 
@@ -34,7 +34,7 @@
 
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
-| **Emmanuel Cortés**             |                                  |                            |                                        |
+| **Emmanuel Cortés**             |   desarrollar las funcionalidades que se me encargaron                               |       Ninguno                     | Seguir con el desarrollo de las funcionalidades                                       |
 | **Samuel Arango**               |                                  |                            |                                        |                                                     
 | **Sara Hurtado**                |                                  |                            |                                        |
 
@@ -42,7 +42,7 @@
 
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
-| **Emmanuel Cortés**             |                                  |                            |                                        |
+| **Emmanuel Cortés**             |  desarrollar las funcionalidades que se me encargaron                                |    Ninguno                        |    Continuar con el desarrollo                                    |
 | **Samuel Arango**               |                                  |                            |                                        |                                                     
 | **Sara Hurtado**                |                                  |                            |                                        |
 
@@ -50,7 +50,7 @@
 
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
-| **Emmanuel Cortés**             |                                  |                            |                                        |
+| **Emmanuel Cortés**             |  desarrollar los requisitos que se me encargaron                           |      Ninguno                      | implementar pruebas al desarrollo hecho                                       |
 | **Samuel Arango**               |                                  |                            |                                        |                                                     
 | **Sara Hurtado**                |                                  |                            |                                        |
 
@@ -58,7 +58,7 @@
 
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
-| **Emmanuel Cortés**             |                                  |                            |                                        |
+| **Emmanuel Cortés**             |   Preparar documento de la entrega del sprint 1, revisar avances de los demas miembros del equipo y adelantar pruebas                            |       Ninguno                     |    Entregar Sprint 1                                    |
 | **Samuel Arango**               |                                  |                            |                                        |                                                     
 | **Sara Hurtado**                |                                  |                            |                                        |
 
@@ -66,6 +66,6 @@
 
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
-| **Emmanuel Cortés**             |                                  |                            |                                        |
+| **Emmanuel Cortés**             |    Realizar entrega del sprint 1                              |    Ninguno                        | Planear el sprint 2                                       |
 | **Samuel Arango**               |                                  |                            |                                        |                                                     
 | **Sara Hurtado**                |                                  |                            |                                        |
