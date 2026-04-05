@@ -35,7 +35,7 @@
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |   desarrollar las funcionalidades que se me encargaron                               |       Ninguno                     | Seguir con el desarrollo de las funcionalidades                                       |
-| **Samuel Arango**               |                                  |                            |                                        |                                                     
+| **Samuel Arango**               |Desarrollo del módulo de registro de gastos, clasificación por categorías y cálculo automático del total de gastos.                                  | Problemas en visualización de valores numéricos (difícil lectura de montos).                           |    Integrar visualización de saldo disponible y mejorar presentación de datos.                                    |                                                     
 | **Sara Hurtado**                |                                  |                            |                                        |
 
 # Weekly 6 (02-03-2026)
