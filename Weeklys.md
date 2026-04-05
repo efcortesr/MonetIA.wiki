@@ -19,7 +19,7 @@
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |  Planeacion del siguiente sprint                                |      ninguno                      |   Designar cada uno de los requisitos a llevar para este sprint a los integrantes del equipo                                     |
-| **Samuel Arango**               |                                  |                            |                                        |                                                     
+| **Samuel Arango**               |  Implementación de la gestión de proyectos, asignación de presupuesto y definición de roles dentro del sistema.                                | Validaciones iniciales incompletas en formularios.                           |                                        |                                                     
 | **Sara Hurtado**                |                                  |                            |                                        |
 
 # Weekly 4 (23-02-2026)
