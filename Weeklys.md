@@ -43,7 +43,7 @@
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |  desarrollar las funcionalidades que se me encargaron                                |    Ninguno                        |    Continuar con el desarrollo                                    |
-| **Samuel Arango**               |                                  |                            |                                        |                                                     
+| **Samuel Arango**               | Implementación de la visualización del saldo disponible y mejora de la lógica financiera del sistema.                                 | Falta de definición de moneda en la aplicación.                           |Iniciar integración del sistema de recomendaciones con IA.                                        |                                                     
 | **Sara Hurtado**                |                                  |                            |                                        |
 
 # Weekly 7 (09-03-2026)
@@ -59,7 +59,7 @@
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |   Preparar documento de la entrega del sprint 1, revisar avances de los demas miembros del equipo y adelantar pruebas                            |       Ninguno                     |    Entregar Sprint 1                                    |
-| **Samuel Arango**               |                                  |                            |                                        |                                                     
+| **Samuel Arango**               |Desarrollo del sistema de recomendaciones con IA (Gemini), incluyendo análisis de gastos, presupuesto y roles.                                  |Latencia en la generación de recomendaciones (tiempo de respuesta alto)                            | Integrar recomendaciones en frontend y manejar errores del servicio de IA.                                       |                                                     
 | **Sara Hurtado**                |                                  |                            |                                        |
 
 # Weekly 9 (23-03-2026)
