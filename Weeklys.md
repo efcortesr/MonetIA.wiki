@@ -20,7 +20,7 @@
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |  Planeacion del siguiente sprint                                |      ninguno                      |   Designar cada uno de los requisitos a llevar para este sprint a los integrantes del equipo                                     |
 | **Samuel Arango**               |  Implementación de la gestión de proyectos, asignación de presupuesto y definición de roles dentro del sistema.                                | Validaciones iniciales incompletas en formularios.                           | Continuar con el desarrollo de registro de gastos y lógica de cálculo automático.                                       |                                                     
-| **Sara Hurtado**                |                                  |                            |                                        |
+| **Sara Hurtado**                |      Reunión para la planeacion del sprint 1                            |    no                        |        Empezar a pensar el planteamiento del sprint 1 y las HU que me sean asignadas                                |
 
 # Weekly 4 (23-02-2026)
 
@@ -28,7 +28,7 @@
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |  Designar cada uno de los requisitos a llevar para este sprint a los integrantes del equipo                                |      Ninguno                      |   Empezar a desarrollar los requisitos que se me encargaron                                     |
 | **Samuel Arango**               |                                  |                            |                                        |                                                     
-| **Sara Hurtado**                |                                  |                            |                                        |
+| **Sara Hurtado**                |                  La organización de las HU de cada integrante                |      No hubieron problemas                      |                  Empezar a desarrollar HU                      |
 
 # Weekly 5 (16-02-2026)
 
@@ -36,7 +36,7 @@
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |   desarrollar las funcionalidades que se me encargaron                               |       Ninguno                     | Seguir con el desarrollo de las funcionalidades                                       |
 | **Samuel Arango**               |Desarrollo del módulo de registro de gastos, clasificación por categorías y cálculo automático del total de gastos.                                  | Problemas en visualización de valores numéricos (difícil lectura de montos).                           |    Integrar visualización de saldo disponible y mejorar presentación de datos.                                    |                                                     
-| **Sara Hurtado**                |                                  |                            |                                        |
+| **Sara Hurtado**                |     Desarrollo de las HU designadas                             |     No hay problemas                       |                                        | Seguir con el desarrollo de las HUH del sprint 1
 
 # Weekly 6 (02-03-2026)
 
@@ -44,7 +44,7 @@
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |  desarrollar las funcionalidades que se me encargaron                                |    Ninguno                        |    Continuar con el desarrollo                                    |
 | **Samuel Arango**               | Implementación de la visualización del saldo disponible y mejora de la lógica financiera del sistema.                                 | Falta de definición de moneda en la aplicación.                           |Iniciar integración del sistema de recomendaciones con IA.                                        |                                                     
-| **Sara Hurtado**                |                                  |                            |                                        |
+| **Sara Hurtado**                |     Implementación de clasificación de gastos                               |           no hubo problemas                 |          terminar las HU faltantes y empezar casos de prueba                              |
 
 # Weekly 7 (09-03-2026)
 
@@ -52,7 +52,7 @@
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |  desarrollar los requisitos que se me encargaron                           |      Ninguno                      | implementar pruebas al desarrollo hecho                                       |
 | **Samuel Arango**               |Preparar documento de la entrega del sprint 1, revisar avances de los demas miembros del equipo y adelantar pruebas                                  |   Ninguno                         | Continuar la documentación y adaptarla al sprint                                       |                                                     
-| **Sara Hurtado**                |                                  |                            |                                        |
+| **Sara Hurtado**                |    Se desarrollo las HU designas y mejoramiento de otras como el calculo automatico de gasto y visualizacion de este gasto en la app.                              |       no hubo problemas                     |         Preparar el documento para la entrega del sprint 1                               |
 
 # Weekly 8 (16-03-2026)
 
@@ -60,7 +60,7 @@
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |   Preparar documento de la entrega del sprint 1, revisar avances de los demas miembros del equipo y adelantar pruebas                            |       Ninguno                     |    Entregar Sprint 1                                    |
 | **Samuel Arango**               |Desarrollo del sistema de recomendaciones con IA (Gemini), incluyendo análisis de gastos, presupuesto y roles.                                  |Latencia en la generación de recomendaciones (tiempo de respuesta alto)                            | Integrar recomendaciones en frontend y manejar errores del servicio de IA.                                       |                                                     
-| **Sara Hurtado**                |                                  |                            |                                        |
+| **Sara Hurtado**                |    Desarrollo del entregable del sprint 1, adelantar HU y pruebas además de validar con el profe                               | Ninguno                           |       Prepararse para la entrega y sustentación del sprint 1                                |
 
 # Weekly 9 (23-03-2026)
 
@@ -68,4 +68,4 @@
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |    Realizar entrega del sprint 1                              |    Ninguno                        | Planear el sprint 2                                       |
 | **Samuel Arango**               |Finalización del sistema de recomendaciones, corrección de errores críticos y apoyo en la documentación del Sprint 1.                                  |   Ajustes finales en integración backend-frontend.                         |    Planificar mejoras del sistema y optimización para el Sprint 2.                                    |                                                     
-| **Sara Hurtado**                |                                  |                            |                                        |
+| **Sara Hurtado**                |           Sustentación y entrega del sprint 1                       |       Ningún problemas                     |                                        | planear sprint 2
