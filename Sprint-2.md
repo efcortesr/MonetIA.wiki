@@ -19,104 +19,167 @@ En este Sprint nos centramos en iterar y mejorar la implementación del producto
 - ✔ Ejecución de Pruebas Automáticas de Software.
 - ✔ Protocolo para las Pruebas de Usabilidad.
 - ✔ Sustentación (hay sustentación para los clientes y para los profesores).
-### Pesos en la Nota
- 
-| Entregable | Peso en la nota |
-|---|---|
-| Caso de Negocio | 20 |
-| Ejecución de Pruebas Automáticas de Software | 20 |
-| Protocolo Pruebas de Usabilidad | 10 |
-| Desarrollo MVP V2 | 30 |
-| Presentación | 20 |
+
  
 ---
  
-## Segunda Versión del Caso de Negocio
+## 4. Finanzas
  
-Para el trabajo del Caso de Negocio, deben actualizar en la Wiki el documento con la estructura que se detalla en el "Esquema del Caso de Negocio". Para la entrega del Sprint 2 sólo deben desarrollar las siguientes secciones de dicho documento:
- 
----
- 
-### 4. Finanzas
- 
-#### Presupuesto Pre-Operación
- 
-Elabore un presupuesto global para la ejecución del proyecto, considerando una tabla como la que se muestra a continuación. Pueden agregar, eliminar, modificar o desglosar los campos de la tabla a su conveniencia.
+### Presupuesto Pre-Operación
  
 | RUBROS | UNIDAD | COSTO UNITARIO | CANTIDAD | SUBTOTAL |
 |---|---|---|---|---|
-| PERSONAL | | | | |
-| EQUIPOS | | | | |
-| LICENCIAS | | | | |
-| ACTIVOS DIGITALES | | | | |
-| TRANSPORTE | | | | |
-| REGISTRO DE PROPIEDAD INTELECTUAL | | | | |
-| PUBLICIDAD | | | | |
-| **TOTAL** | | | | |
+| PERSONAL | Valor mensual | $1.800.000 COP (Desarrollador junior) | 3 | $5.400.000 |
+| EQUIPOS | Computador portátil | $3.000.000 COP | 3 | $9.000.000 |
+| LICENCIAS / ACTIVOS DIGITALES | Licencia | $150.000 COP | 3 | $450.000 |
+| TRANSPORTE | Mensual | $120.000 COP | 3 | $360.000 |
+| REGISTRO DE PROPIEDAD INTELECTUAL | Servicio | $400.000 COP | 1 | $400.000 |
+| PUBLICIDAD | Campaña (redes sociales + publicidad física) | $700.000 COP | 1 | $700.000 |
+| **TOTAL** | | | | **$16.310.000 COP** |
  
-Una vez completada la anterior tabla, tendrá el presupuesto de lo que costaría desarrollar el producto o servicio para llevarlo al mercado; es allí cuando comienza la operación.
+#### Justificación de Valores
  
-#### Presupuesto de la Operación
+- **Personal:** Se estimó un valor de $1.800.000 mensual por desarrollador considerando prácticas académicas o perfiles junior en Medellín, basado en rangos reportados por plataformas como Computrabajo, Glassdoor Colombia y observatorios laborales del sector TI.
+- **Equipos:** El costo promedio de un portátil de desarrollo en Colombia oscila entre $2.5M y $4M COP (referencia: Mercado Libre, Alkosto, Éxito), por lo que se toma un promedio de $3.000.000.
+- **Licencias:** Incluye herramientas como dominios, servicios cloud básicos o herramientas premium. Muchas son gratuitas en etapa académica, pero se estima un costo moderado.
+- **Transporte:** Basado en tarifa integrada del sistema Metro de Medellín (~$3.200 por trayecto en 2026), estimando uso frecuente mensual.
+- **Propiedad intelectual:** Basado en tarifas aproximadas de registro ante la SIC (Superintendencia de Industria y Comercio).
+- **Publicidad:** Estimación de campañas básicas en redes sociales (Meta Ads / Google Ads) en Colombia.
+---
  
-Una vez establecido el presupuesto para desarrollar el producto o servicio, procedemos a presupuestar el costo de su distribución, venta y uso.
+### Presupuesto de la Operación
  
-Estime a continuación los costos fijos y variables para mantener la operación.
+Una vez desarrollado el sistema, se estiman los costos necesarios para su funcionamiento continuo.
  
-**Costos Fijos**
- 
-Costos que se mantienen independientes del número de productos o clientes; estime su valor aproximado mensual.
+#### Costos Fijos
  
 | Rubro | Valor mensual |
 |---|---|
-| | |
+| Servidor (VPS / Cloud básico) | $200.000 |
+| Base de datos / almacenamiento | $150.000 |
+| Mantenimiento técnico | $1.200.000 |
+| Licencias de software | $100.000 |
+| **TOTAL** | **$1.650.000** |
  
-**Costos Variables**
+##### Justificación
  
-Son costos asociados a la cantidad de productos o clientes.
+- **Servidor:** Basado en servicios como AWS, DigitalOcean o Render, con instancias básicas para aplicaciones web.
+- **Base de datos:** Costos asociados a almacenamiento en la nube o servicios gestionados.
+- **Mantenimiento:** Considera un desarrollador part-time para soporte del sistema.
+- **Licencias:** Incluye herramientas SaaS o APIs necesarias.
+#### Costos Variables
  
 | Rubro | Valor por unidad o cliente |
 |---|---|
-| | |
+| Uso de APIs de IA (Gemini) | $100 - $300 por 1.000 requests |
+| Soporte por cliente | $5.000 |
+| Escalabilidad infraestructura | Variable según uso |
  
+##### Justificación
+ 
+- **IA (Gemini):** Basado en costos públicos de APIs de modelos generativos (Google AI / OpenAI), donde el costo depende del número de consultas.
+- **Soporte:** Tiempo estimado de atención por cliente.
+- **Infraestructura:** Escala según número de usuarios activos.
 ---
  
-### 5. Riesgos
+## 5. Riesgos
  
-#### Inventario de Riesgos
+### Inventario de Riesgos
  
-Identifique los posibles riesgos asociados al desarrollo y operación del proyecto.
+Se identificaron los principales riesgos asociados al desarrollo e implementación del sistema MonetIA, considerando aspectos técnicos, operativos y de negocio.
  
 | Código | Riesgo | Descripción |
 |---|---|---|
-| R1 | Falla del servidor | Interrupción de la potencia durante 5 minutos por falla en la UPS |
-| R2 | (…) | |
+| R1 | Fallo en integración con IA | Problemas en la integración con la API de Gemini pueden impedir generar recomendaciones. |
+| R2 | Datos inconsistentes | Errores en el registro de gastos pueden afectar los indicadores financieros. |
+| R3 | Bajo rendimiento del sistema | El uso de múltiples consultas y gráficos puede afectar el rendimiento del sistema. |
+| R4 | Sobrecostos en APIs | Uso excesivo de la API de IA puede generar costos mayores a los previstos. |
+| R5 | Mala experiencia de usuario | Interfaces complejas pueden dificultar la interacción con el dashboard. |
+| R6 | Pérdida de datos | Fallos en la base de datos pueden ocasionar pérdida de información financiera. |
+| R7 | Problemas de seguridad | Accesos no autorizados pueden comprometer datos sensibles del proyecto. |
  
-#### Matriz de Probabilidad e Impacto
+---
  
-Ubíquelos en la matriz de probabilidad e impacto.
+### Matriz de Probabilidad e Impacto
  
-| PROBABILIDAD \ IMPACTO | Despreciable | Marginal | Moderado | Crítico | Catastrófico |
+|  | Despreciable | Marginal | Moderado | Crítico | Catastrófico |
 |---|---|---|---|---|---|
-| **Seguro** | Riesgo Bajo | Riesgo Moderado | Riesgo Alto | Riesgo Extremo | Riesgo Extremo |
-| **Muy Probable** | Riesgo Mínimo | Riesgo Bajo | Riesgo Moderado | Riesgo Moderado | Riesgo Extremo |
-| **Posible** | Riesgo Mínimo | Riesgo Bajo | Riesgo Moderado | Riesgo Moderado | Riesgo Alto |
-| **Poco Probable** | Riesgo Mínimo | Riesgo Bajo | Riesgo Bajo | Riesgo Moderado | Riesgo Alto |
-| **Raro** | Riesgo Mínimo | Riesgo Mínimo | Riesgo Bajo | Riesgo Moderado | Riesgo Alto |
+| **Seguro** | | | | | |
+| **Muy Probable** | | | R5 | R1, R2 | |
+| **Posible** | | | R3, R4 | R7 | |
+| **Poco Probable** | | | R6 | | |
+| **Raro** | | | | | |
  
-#### Matriz RACI
+#### Justificación Individual
  
-Use la matriz RACI (**R:** Responsible, **A:** Accountable, **C:** Consulted, **I:** Informed) para establecer el nivel de involucramiento de las personas en el proyecto; incluido el Product Owner.
+**R1 – Fallo en la integración con IA**
+Se clasifica como probabilidad *posible* debido a que la dependencia de servicios externos como la API de Gemini puede generar fallos ocasionales por latencia o disponibilidad. Su impacto es *crítico*, ya que afecta directamente la funcionalidad principal del sistema: la generación de recomendaciones. Por ello se ubica en un nivel de riesgo **alto**.
  
-| Actividad de gestión de riesgos | Product Owner (PO) | Scrum Master (SM) | Tech Lead (TL) | Stakeholder (…) |
+**R2 – Datos inconsistentes en los gastos**
+Se considera *muy probable*, ya que depende directamente de la entrada de datos por parte del usuario, lo que aumenta la posibilidad de errores. El impacto es *crítico*, porque afecta la precisión de los indicadores financieros y las recomendaciones de la IA. Por esta razón se clasifica como riesgo **extremo**.
+ 
+**R3 – Bajo rendimiento del sistema**
+Se clasifica como probabilidad *posible*, dado que el uso de múltiples consultas, cálculos y gráficos puede afectar el desempeño bajo ciertas condiciones. El impacto es *moderado*, ya que, aunque no detiene el sistema, sí afecta la experiencia del usuario. Se ubica como riesgo **moderado**.
+ 
+**R4 – Sobrecostos en el uso de la API de IA**
+Se considera probabilidad *posible*, ya que depende del volumen de uso por parte de los usuarios. El impacto es *moderado*, debido a que afecta principalmente el aspecto económico, pero no detiene la operación del sistema. Por ello se clasifica como riesgo **moderado**.
+ 
+**R5 – Mala experiencia de usuario**
+Se clasifica como *muy probable*, dado que el sistema incluye dashboards y múltiples funcionalidades que pueden generar confusión si no están bien diseñadas. El impacto es *moderado*, ya que afecta la adopción del sistema pero no su funcionamiento técnico. Se ubica como riesgo **moderado**.
+ 
+**R6 – Pérdida de datos**
+Se considera *poco probable*, ya que el uso de bases de datos modernas reduce este riesgo. Sin embargo, su impacto es *crítico*, debido a que implica la pérdida de información financiera sensible. Por esta razón se clasifica como riesgo **moderado**.
+ 
+**R7 – Problemas de seguridad**
+Se clasifica como probabilidad *posible*, debido a la exposición de endpoints y datos financieros en aplicaciones web. El impacto es *crítico*, ya que compromete la confidencialidad de la información. Se ubica como riesgo **alto**.
+ 
+---
+ 
+### Matriz RACI
+ 
+Use la matriz RACI (R: Responsible, A: Accountable, C: Consulted, I: Informed) para establecer el nivel de involucramiento de las personas en el proyecto; incluido el Product Owner.
+ 
+| Actividad de gestión de riesgos | Product Owner (PO) | Scrum Master (SM) | Tech Lead (TL) | Stakeholder |
 |---|---|---|---|---|
 | 1. Identificar riesgos | A | R | C | I |
-| 2. (…) | | | | |
+| 2. Analizar y evaluar riesgos | A | R | C | I |
+| 3. Priorizar riesgos | A | R | C | I |
+| 4. Definir estrategias de mitigación | A | C | R | I |
+| 5. Implementar acciones de mitigación | I | C | R | I |
+| 6. Monitorear y controlar riesgos | A | R | C | I |
+| 7. Comunicar estado de riesgos | A | R | C | I |
  
-#### Estrategias de Mitigación
+---
  
-Después de identificar y analizar los riesgos asociados al proyecto, se debe plantear al menos una estrategia para mitigar o contener cada uno de ellos.
+### Estrategias de Mitigación
  
-Dichas estrategias deben ser coherentes con los responsables, pertinentes a la probabilidad y efectivas frente al impacto de sus respectivos riesgos.
+**R1 – Fallo en la integración con IA**
+Se implementará un sistema de respaldo (*fallback*) basado en reglas predefinidas cuando la API de Gemini no responda o falle. Adicionalmente, se controlará el tiempo de espera de las peticiones para evitar bloqueos del sistema.
+*Responsable: Tech Lead (implementación) – Scrum Master (seguimiento)*
+ 
+**R2 – Datos inconsistentes en los gastos**
+Se establecerán validaciones estrictas tanto en frontend como en backend para asegurar la calidad de los datos ingresados. Además, se implementarán restricciones de formato, rangos válidos y confirmaciones de usuario antes de guardar la información.
+*Responsable: Tech Lead (implementación) – Product Owner (definición de reglas)*
+ 
+**R3 – Bajo rendimiento del sistema**
+Se optimizarán las consultas a la base de datos mediante el uso de agregaciones y reducción de carga en memoria. También se implementarán técnicas de carga progresiva (*lazy loading*) en el frontend para mejorar la experiencia del usuario.
+*Responsable: Tech Lead*
+ 
+**R4 – Sobrecostos en el uso de la API de IA**
+Se limitará la generación de recomendaciones mediante un enfoque bajo demanda (botón "Generar recomendaciones"), evitando llamadas innecesarias a la API. Adicionalmente, se controlará el número de peticiones por usuario.
+*Responsable: Product Owner (definición) – Tech Lead (implementación)*
+ 
+**R5 – Mala experiencia de usuario**
+Se aplicarán principios de usabilidad y diseño centrado en el usuario, incluyendo mejoras en contraste visual, claridad de información y simplificación de interfaces. Se realizarán pruebas de usuario para validar la comprensión del sistema.
+*Responsable: Scrum Master (coordinación) – Tech Lead (implementación)*
+ 
+**R6 – Pérdida de datos**
+Se implementarán mecanismos de respaldo (*backups*) periódicos en la base de datos y control de versiones en el sistema. También se validará la integridad de los datos antes de operaciones críticas.
+*Responsable: Tech Lead*
+ 
+**R7 – Problemas de seguridad**
+Se implementarán mecanismos de autenticación y autorización en los endpoints del backend, asegurando que solo usuarios autorizados puedan acceder a la información. Además, se evitará exponer datos sensibles en las respuestas del sistema.
+*Responsable: Tech Lead – Scrum Master (seguimiento)*
  
 ---
  
