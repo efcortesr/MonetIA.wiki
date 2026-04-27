@@ -2,12 +2,6 @@
 ## Documento Maestro – Sprint 2
  
 ---
-## Entrega Sprint 2
- 
-A continuación, encontrarán todos los ítems evaluables para el Sprint 2. Recuerden que todo esto debe diligenciarse en la plataforma de gestión de proyectos que se esté utilizando. **NO se recibe un documento por aparte; SOLO SE REVISA LA HERRAMIENTA DE GESTIÓN DE PROYECTOS.**
- 
-En este Sprint nos centramos en iterar y mejorar la implementación del producto. **SE ESPERAN AVANCES SUBSTANCIALES A NIVEL DE DESARROLLO.**
- 
 ### Entregables
  
 - ✔ Producto Software con la funcionalidad comprometida para el Sprint 2.
@@ -22,7 +16,8 @@ En este Sprint nos centramos en iterar y mejorar la implementación del producto
 
  
 ---
- 
+## Segunda Versión del Caso de Negocio
+
 ## 4. Finanzas
  
 ### Presupuesto Pre-Operación
