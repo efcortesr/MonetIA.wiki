@@ -2,16 +2,6 @@
 ## Documento Maestro – Sprint 2
  
 ---
- 
-> **Notas importantes:**
-> - Por cada sprint es necesario tener un repositorio de las ceremonias hechas al interior del equipo, con sus respectivas evidencias (grabaciones, fotos, actas de reuniones). Estas evidencias tendrán un peso en la rúbrica de evaluación.
-> - En este documento se enuncian los contenidos de cada entrega, pero no serán documentos en Word, sino que serán secciones dentro de una Wiki (o su elemento homólogo en la herramienta de gestión del proyecto en la que se esté trabajando).
-> - En cada entrega hay una presentación, y cada presentación tiene contenidos asociados.
-> - La sustentación de cada entrega es de carácter obligatorio. Si un integrante no asiste a la sustentación, tendrá una nota 0.0 en el Sprint.
-> - Este documento estará disponible en Teams.
- 
----
- 
 ## Entrega Sprint 2
  
 A continuación, encontrarán todos los ítems evaluables para el Sprint 2. Recuerden que todo esto debe diligenciarse en la plataforma de gestión de proyectos que se esté utilizando. **NO se recibe un documento por aparte; SOLO SE REVISA LA HERRAMIENTA DE GESTIÓN DE PROYECTOS.**
