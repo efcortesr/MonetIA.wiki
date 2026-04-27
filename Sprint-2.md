@@ -123,17 +123,60 @@ Dichas estrategias deben ser coherentes con los responsables, pertinentes a la p
 ## Protocolo Pruebas de Usabilidad
  
 Planear las pruebas de usabilidad con los usuarios finales que van a utilizar el sistema, usando como referencia el "Protocolo de Pruebas de Usabilidad".
- 
-> **OJO:** Solo se deben planear las pruebas; la ejecución de estas se realizará durante el Sprint 3.
- 
-### Protocolo
- 
-| Criterio | Preguntas de verificación |
-|---|---|
-| **Tareas** | ¿Las tareas están redactadas de forma comprensible? ¿Las tareas representan objetivos reales del usuario? |
-| **Hipótesis y Preguntas** | ¿Las hipótesis están formuladas con base en el diseño o supuestos previos? ¿Las preguntas de investigación están alineadas con las tareas? ¿Los criterios de evaluación son medibles (p. ej. tiempo, tasa de éxito, errores, satisfacción)? |
- 
+## 1. Tareas
+
+### Verificaciones:
+- ¿Las tareas están redactadas de forma comprensible?
+- ¿Las tareas representan objetivos reales del usuario?
+
+### Tareas Planificadas:
+
+| # | Tarea | Descripción | Objetivo Real |
+|---|-------|-------------|---------------|
+| 1 | Crear un nuevo proyecto | El usuario debe crear un proyecto con nombre, presupuesto inicial y categorías | Verificar que la interfaz de creación es intuitiva y clara |
+| 2 | Registrar un gasto | El usuario debe registrar un gasto asignándolo a un proyecto, categoría, monto y descripción | Validar que el flujo de ingreso de datos es eficiente |
+| 3 | Consultar al asistente IA | El usuario debe hacer una pregunta al chat financiero y obtener una respuesta contextualizada | Confirmar que el chatbot proporciona información útil y comprensible |
+| 4 | Revisar alertas presupuestales | El usuario debe visualizar las alertas cuando un proyecto alcanza 80%+ de consumo | Verificar que las alertas son visibles y claras |
+| 5 | Analizar proyectos | El usuario debe acceder al dashboard de un proyecto y revisar gastos, roles y recomendaciones | Validar que la visualización de datos es clara e informativa |
+
 ---
+
+## 2. Hipótesis y Preguntas
+
+### Verificaciones:
+- ¿Las hipótesis están formuladas con base en el diseño o supuestos previos?
+- ¿Las preguntas de investigación están alineadas con las tareas?
+- ¿Los criterios de evaluación son medibles? (p. ej. tiempo, tasa de éxito, errores, satisfacción)
+
+### Hipótesis Planificadas:
+
+| # | Hipótesis | Preguntas de Investigación | Criterios de Evaluación |
+|---|-----------|---------------------------|------------------------|
+| H1 | Los usuarios pueden crear un proyecto sin ayuda | ¿Cuánto tiempo tarda un usuario en crear un proyecto? ¿Cometió errores? | Tiempo: < 2 min, Tasa de éxito: 100%, Errores: 0 |
+| H2 | El registro de gastos es rápido e intuitivo | ¿Es clara la diferencia entre categorías? ¿Se completa sin errores? | Tiempo: < 1.5 min por gasto, Satisfacción: ≥ 4/5 |
+| H3 | El asistente IA entiende y responde preguntas financieras | ¿Las respuestas son precisas y útiles? ¿El usuario comprende la respuesta? | Precisión: ≥ 90%, Comprensión: ≥ 4/5 |
+| H4 | Las alertas presupuestales son visibles | ¿El usuario identifica inmediatamente las alertas? ¿Las entiende? | Detección: < 5 seg, Comprensión: 100% |
+| H5 | El dashboard proporciona análisis útiles | ¿El usuario encuentra la información que busca? ¿Es visual y clara? | Encontrabilidad: ≥ 4/5, Claridad: ≥ 4/5 |
+
+## 3. Escenarios de Prueba
+
+1. **Escenario 1:** Usuario nuevo sin experiencia previa
+2. **Escenario 2:** Usuario con experiencia en finanzas
+3. **Escenario 3:** Usuario con bajo nivel de alfabetización digital
+
+## 4. Cronograma Previsto
+
+- **Planificación:** Semana actual (Semana de Apr 27)
+- **Ejecución:** Sprint 3 (fecha a definir)
+- **Análisis de resultados:** Post Sprint 3
+
+---
+
+##  Notas
+
+- Estas pruebas son esenciales antes de hacer cambios mayores en el diseño o UX.
+- Se pueden ejecutar en fases (primero 3 usuarios, después 5) para implementar ajustes iterativos.
+- Los resultados servirán para mejorar la experiencia de usuario antes del lanzamiento final.
  
 ## Pruebas Automáticas de Software
  
