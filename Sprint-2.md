@@ -180,19 +180,21 @@ Planear las pruebas de usabilidad con los usuarios finales que van a utilizar el
  
 ## Pruebas Automáticas de Software
  
-El proyecto debe tener una estrategia de pruebas automáticas que garanticen la calidad y el buen funcionamiento de la aplicación.
- 
-Documentar la estrategia que se va a usar usando la siguiente tabla:
- 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |---|---|---|
-| La funcionalidad que va a ser probada, por ejemplo: Algoritmo, Funcionalidad, Historia de Usuario, Flujo completo, Integración entre Componentes | El tipo de prueba que se va a usar, por ejemplo: Unitarias, Propiedades, Escenarios, Integración, E2E, Golden, Performance | Argumentar por qué se escogió ese tipo de prueba para la funcionalidad en particular. |
- 
-Debe de existir coherencia entre las pruebas automáticas y los casos de prueba y criterios de aceptación de sus respectivas historias de usuario.
- 
-> **Ojo:** Las pruebas automáticas no reemplazan completamente las pruebas manuales; por el contrario, las complementan y permiten que las manuales se enfoquen en aspectos más humanos como la usabilidad.
- 
-Todas las funcionalidades entregadas deben estar cubiertas por **al menos dos pruebas automáticas**: una que contemple el *happy path*, y otra para un flujo alternativo.
+| Creación de proyectos | Integración / API | Se valida que el sistema permita crear un proyecto correctamente cuando el usuario envía datos válidos, verificando que el endpoint responda exitosamente y que la información quede registrada. |
+| Creación de proyectos con datos inválidos | Integración / API | Se prueba un flujo alternativo donde faltan campos obligatorios o se envían valores incorrectos, garantizando que el sistema rechace la solicitud y devuelva errores de validación. |
+| Consulta de proyectos registrados | Integración / API | Se verifica que el sistema pueda listar o consultar los proyectos existentes, asegurando que el frontend pueda consumir correctamente la información del backend. |
+| Registro de gastos asociados a un proyecto | Integración / API | Se comprueba que un gasto pueda registrarse correctamente y quedar asociado a un proyecto y una categoría, ya que esta funcionalidad es central para el control financiero de MonetIA. |
+| Registro de gastos con monto inválido | Integración / API | Se valida un flujo alternativo en el que el usuario intenta registrar un gasto con un monto negativo, vacío o no permitido, evitando inconsistencias en los datos financieros. |
+| Gestión de categorías de gasto | Integración / API | Se prueba que las categorías puedan ser creadas o consultadas correctamente, ya que permiten clasificar los gastos y alimentar los análisis financieros del sistema. |
+| Cálculo de consumo del presupuesto | Unitaria | Se valida la lógica encargada de calcular cuánto presupuesto ha sido consumido a partir de los gastos registrados, sin depender de la interfaz ni de servicios externos. |
+| Generación de recomendaciones financieras | Unitaria / Servicio | Se prueba la lógica del servicio de recomendaciones para verificar que genere sugerencias coherentes según el estado del proyecto, presupuesto, gastos y categorías dominantes. |
+| Generación de recomendaciones cuando falla la IA | Unitaria / Flujo alternativo | Se valida que el sistema use correctamente el mecanismo de respaldo cuando no hay API Key de Gemini o cuando el servicio externo falla, evitando que la aplicación se rompa. |
+| Consulta de recomendaciones desde el frontend | Integración / API | Se verifica que el frontend pueda solicitar recomendaciones al backend y recibir una respuesta válida en formato JSON para mostrarla al usuario. |
+| Validación de construcción del frontend | Build / Estática | Se ejecuta el proceso de construcción del frontend para comprobar que no existan errores de TypeScript, dependencias o estructura que impidan desplegar la aplicación. |
+| Calidad general del código | Análisis estático | Se usa SonarQube como herramienta complementaria para detectar code smells, duplicación, posibles vulnerabilidades y problemas de mantenibilidad. No reemplaza las pruebas automáticas, pero aporta evidencia adicional de calidad. |
+
  
 ### Extras
  
