@@ -76,15 +76,15 @@
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |    Designar las historias de usuario y tareas a cada integrante del equipo                              |    Ninguno                        | Empezar con la realización de las historias de usuario asignadas                                       |
 | **Samuel Arango**               |                                  |                        |                                       |                                                     
-| **Sara Hurtado**                |                         |          |      |
+| **Sara Hurtado**                | Se realizó una reunión para designar las HU a trabajar                        |   Ninguno       |   Empezar a realizar las historias   |
 
 # Weekly 11 (06-04-2026)
 
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
-| **Emmanuel Cortés**             |    Realizacion de las historias de usario asignadas                              |    Ninguno                        | Seguir con el desarrollo de las funcionalidades restantes                                       |
+| **Emmanuel Cortés**             |    Realización de las historias de usuario asignadas                              |    Ninguno                        | Seguir con el desarrollo de las funcionalidades restantes                                       |
 | **Samuel Arango**               |                                  |                            |                                       |                                                     
-| **Sara Hurtado**                |                                |            |      |
+| **Sara Hurtado**                | Empecé a trabajar en mi HU que esta relacionada con la implementación de un chatbot  |     Ninguno                               |  continuar con  la funcionalidad     |
 
 # Weekly 12 (13-04-2026)
 
@@ -92,7 +92,7 @@
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             | Terminacion de las funcionalidades restantes                             |    Ninguno                        | Empezar con la planeación de las pruebas automatizadas                                       |
 | **Samuel Arango**               |                                  |                           |                                      |                                                     
-| **Sara Hurtado**                |                          |           |    |
+| **Sara Hurtado**                |   Se termina las HU implentadas para este sprint                       |  ninguno         |  realizar mi parte del documento  |
 
 # Weekly 13 (20-04-2026)
 
@@ -100,7 +100,7 @@
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             | Implementación de las pruebas automatizadas    |    Ninguno                        | Alistar el documento del sprint 2                                       |
 | **Samuel Arango**               |                                  |                            |                                      |                                                     
-| **Sara Hurtado**                |                               |            |     |  
+| **Sara Hurtado**                |        Realice el protocolo de las pruebas de usabilidad a implementar en el sprint 3 | ninguno        | probar que este funcionanado la aplicación y adicional revisar el entregable.|  
 
 # Weekly 14 (27-04-2026)
 
@@ -108,4 +108,4 @@
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |   Finalizacion al completo y entrega del sprint 2                              |    Ninguno                        | Planear el sprint 3                                       |
 | **Samuel Arango**               |                                  |                           |                                    |                                                     
-| **Sara Hurtado**                |                           |            |     |                        
+| **Sara Hurtado**                |          Se finalizo el sprint 2 y nos reunimos para mostrar lo realizado y modificar problemas pequeños                 | ninguno           |   planear el sprint 3  |                        
