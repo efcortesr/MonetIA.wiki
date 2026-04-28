@@ -202,7 +202,7 @@ Planear las pruebas de usabilidad con los usuarios finales que van a utilizar el
  
 ### Tareas de Usabilidad
  
-#### Tarea 1 — Crear un nuevo proyecto
+#### Tarea 1: Crear un nuevo proyecto
  
 **Enunciado para el usuario:**
 > "Imagina que tu equipo va a iniciar un nuevo proyecto de infraestructura tecnológica con un presupuesto de 80 millones de pesos, que comienza en mayo y termina en octubre de este año. Ingresa esta información en el sistema."
@@ -218,7 +218,7 @@ Planear las pruebas de usabilidad con los usuarios finales que van a utilizar el
 - Comprensión del campo "Presupuesto" con formato COP.
 
  
-#### Tarea 2 — Registrar un gasto en un proyecto existente
+#### Tarea 2: Registrar un gasto en un proyecto existente
  
 **Enunciado para el usuario:**
 > "Acabas de recibir una factura por servicios en la nube por 2.500.000 pesos, correspondiente al 15 de abril. Regístrala en el proyecto que acabas de crear o en uno de los proyectos existentes."
@@ -234,7 +234,7 @@ Planear las pruebas de usabilidad con los usuarios finales que van a utilizar el
 - Comprensión del mensaje de confirmación o actualización del dashboard.
 
 
-#### Tarea 3 — Consultar el estado presupuestario de un proyecto
+#### Tarea 3: Consultar el estado presupuestario de un proyecto
  
 **Enunciado para el usuario:**
 > "Necesitas preparar un informe rápido sobre el estado financiero de uno de tus proyectos. Averigua cuánto se ha gastado, cuánto queda disponible y si el proyecto tiene alguna alerta activa."
@@ -250,7 +250,7 @@ Planear las pruebas de usabilidad con los usuarios finales que van a utilizar el
 - Satisfacción con la claridad de la información (escala 1–5).
 
  
-#### Tarea 4 — Generar y leer recomendaciones de IA para un proyecto
+#### Tarea 4: Generar y leer recomendaciones de IA para un proyecto
  
 **Enunciado para el usuario:**
 > "Quieres saber si la inteligencia artificial tiene sugerencias para optimizar los costos del proyecto. Búscalas y cuéntanos qué acciones recomendarías tomar con base en lo que encontraste."
@@ -267,7 +267,7 @@ Planear las pruebas de usabilidad con los usuarios finales que van a utilizar el
 - Satisfacción con la utilidad percibida de las sugerencias (escala 1–5).
 
  
-#### Tarea 5 — Consultar predicciones de riesgo en AI Insights
+#### Tarea 5: Consultar predicciones de riesgo en AI Insights
  
 **Enunciado para el usuario:**
 > "Tienes una reunión con la dirección en una hora y necesitas explicar qué tan probable es que alguno de los proyectos se salga del presupuesto. Usa el sistema para encontrar esa información."
@@ -284,7 +284,7 @@ Planear las pruebas de usabilidad con los usuarios finales que van a utilizar el
 - Satisfacción con la claridad visual (escala 1–5).
 
  
-#### Tarea 6 — Usar el asistente financiero de chat
+#### Tarea 6: Usar el asistente financiero de chat
  
 **Enunciado para el usuario:**
 > "Imagina que no tienes tiempo de revisar todos los proyectos uno por uno. Usa el asistente del sistema para preguntarle cuál es el proyecto que más presupuesto ha consumido y qué categoría concentra más gastos."
