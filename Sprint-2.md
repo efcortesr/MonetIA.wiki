@@ -190,7 +190,7 @@ Planear las pruebas de usabilidad con los usuarios finales que van a utilizar el
 - Evaluar la claridad del lenguaje, íconos y estructuras visuales.
 
  
-## Participantes
+### Participantes
  
 **Perfil objetivo:**
 - Gestores de proyectos con experiencia en seguimiento presupuestario.
@@ -354,19 +354,6 @@ Las hipótesis están formuladas con base en decisiones de diseño actuales y su
 | Confianza en la IA | Pregunta abierta + escala | 1 a 5 |
 | Claridad de la información | Observación + pregunta directa | 1 a 5 |
 | Satisfacción general (SUS simplificado) | Cuestionario al final | 0 a 100 |
- 
- 
-
-## Cronograma de Ejecución (Sprint 3)
- 
-| Actividad | Responsable | Fecha estimada |
-|-----------|-------------|----------------|
-| Revisión y aprobación de este plan | Equipo completo | Inicio Sprint 3 |
-| Preparación del ambiente de pruebas | Desarrollador backend/frontend | Semana 1, Sprint 3 |
-| Reclutamiento de participantes | Product Owner / Equipo | Semana 1, Sprint 3 |
-| Ejecución de sesiones (5–8 participantes) | Moderador + Observador | Semana 2, Sprint 3 |
-| Análisis de resultados y síntesis | Equipo UX / Diseño | Semana 2–3, Sprint 3 |
-| Presentación de hallazgos y plan de mejoras | Todo el equipo | Cierre Sprint 3 |
  
 ---
  
