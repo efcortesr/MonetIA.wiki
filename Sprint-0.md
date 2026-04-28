@@ -229,7 +229,7 @@ El alcance del MVP (Minimum Viable Product) de MonetIA se centra en ofrecer úni
 
 ```mermaid
 flowchart TD
-    A[Frontend<br/>React + TypeScript] <--> B[Backend<br/>NestJS + TypeScript]
+    A[Frontend<br/>React + TypeScript] <--> B[Backend<br/>Django + Python]
     B <--> C[Base de Datos<br/>PostgreSQL + Redis]
     B <--> D[Servicios Externos<br/>IA + Storage]
 ```
