@@ -181,60 +181,194 @@ Se implementarán mecanismos de autenticación y autorización en los endpoints 
 ## Protocolo Pruebas de Usabilidad
  
 Planear las pruebas de usabilidad con los usuarios finales que van a utilizar el sistema, usando como referencia el "Protocolo de Pruebas de Usabilidad".
-## 1. Tareas
 
-### Verificaciones:
-- ¿Las tareas están redactadas de forma comprensible?
-- ¿Las tareas representan objetivos reales del usuario?
+### Objetivos de las Pruebas
+ 
+- Verificar que los usuarios pueden completar las tareas clave sin asistencia externa.
+- Identificar puntos de fricción en la navegación y comprensión de la información financiera.
+- Medir la eficacia de los componentes de IA (recomendaciones, predicciones, chat financiero).
+- Evaluar la claridad del lenguaje, íconos y estructuras visuales.
 
-### Tareas Planificadas:
+ 
+## Participantes
+ 
+**Perfil objetivo:**
+- Gestores de proyectos con experiencia en seguimiento presupuestario.
+- Coordinadores financieros o administrativos que trabajan con reportes de gastos.
+- No se requiere conocimiento técnico previo en software de IA.
+- gente inexperta en proyectos que pruebe la pagina.
+**Número de participantes:** 5 a 8 personas.
+ 
+ 
+### Tareas de Usabilidad
+ 
+#### Tarea 1 — Crear un nuevo proyecto
+ 
+**Enunciado para el usuario:**
+> "Imagina que tu equipo va a iniciar un nuevo proyecto de infraestructura tecnológica con un presupuesto de 80 millones de pesos, que comienza en mayo y termina en octubre de este año. Ingresa esta información en el sistema."
+ 
+**Objetivo real del usuario:** Registrar un proyecto con nombre, fechas y presupuesto desde cero.
+ 
+**Flujo esperado:** `/projects/new` → formulario → redirección a detalle del proyecto.
+ 
+**Criterios de evaluación:**
+- Tiempo en completar la tarea (benchmark: menos de 3 minutos).
+- Tasa de éxito sin ayuda (meta: 100%).
+- Número de errores o retrocesos en el formulario.
+- Comprensión del campo "Presupuesto" con formato COP.
 
-| # | Tarea | Descripción | Objetivo Real |
-|---|-------|-------------|---------------|
-| 1 | Crear un nuevo proyecto | El usuario debe crear un proyecto con nombre, presupuesto inicial y categorías | Verificar que la interfaz de creación es intuitiva y clara |
-| 2 | Registrar un gasto | El usuario debe registrar un gasto asignándolo a un proyecto, categoría, monto y descripción | Validar que el flujo de ingreso de datos es eficiente |
-| 3 | Consultar al asistente IA | El usuario debe hacer una pregunta al chat financiero y obtener una respuesta contextualizada | Confirmar que el chatbot proporciona información útil y comprensible |
-| 4 | Revisar alertas presupuestales | El usuario debe visualizar las alertas cuando un proyecto alcanza 80%+ de consumo | Verificar que las alertas son visibles y claras |
-| 5 | Analizar proyectos | El usuario debe acceder al dashboard de un proyecto y revisar gastos, roles y recomendaciones | Validar que la visualización de datos es clara e informativa |
+ 
+#### Tarea 2 — Registrar un gasto en un proyecto existente
+ 
+**Enunciado para el usuario:**
+> "Acabas de recibir una factura por servicios en la nube por 2.500.000 pesos, correspondiente al 15 de abril. Regístrala en el proyecto que acabas de crear o en uno de los proyectos existentes."
+ 
+**Objetivo real del usuario:** Agregar un gasto con categoría, monto y fecha desde el detalle del proyecto.
+ 
+**Flujo esperado:** `/projects/[id]` → sección "Registrar gastos" → formulario → confirmación visual.
+ 
+**Criterios de evaluación:**
+- Tiempo en completar la tarea (benchmark: menos de 2 minutos).
+- El usuario encuentra el formulario sin instrucciones adicionales.
+- Selección correcta de categoría.
+- Comprensión del mensaje de confirmación o actualización del dashboard.
 
+
+#### Tarea 3 — Consultar el estado presupuestario de un proyecto
+ 
+**Enunciado para el usuario:**
+> "Necesitas preparar un informe rápido sobre el estado financiero de uno de tus proyectos. Averigua cuánto se ha gastado, cuánto queda disponible y si el proyecto tiene alguna alerta activa."
+ 
+**Objetivo real del usuario:** Interpretar los KPIs financieros y alertas sin necesitar instrucciones externas.
+ 
+**Flujo esperado:** `/projects/[id]` → tarjetas KPI → alertas de presupuesto → gráficos del dashboard financiero.
+ 
+**Criterios de evaluación:**
+- El usuario puede responder verbalmente las tres preguntas (gastado, disponible, alertas) en menos de 2 minutos.
+- Comprensión correcta de los indicadores "Consumo" y "Presupuesto restante".
+- Identificación espontánea de alertas de color (rojo/amarillo).
+- Satisfacción con la claridad de la información (escala 1–5).
+
+ 
+#### Tarea 4 — Generar y leer recomendaciones de IA para un proyecto
+ 
+**Enunciado para el usuario:**
+> "Quieres saber si la inteligencia artificial tiene sugerencias para optimizar los costos del proyecto. Búscalas y cuéntanos qué acciones recomendarías tomar con base en lo que encontraste."
+ 
+**Objetivo real del usuario:** Acceder, generar e interpretar las recomendaciones generadas por Gemini.
+ 
+**Flujo esperado:** `/projects/[id]` → sección "Recomendaciones IA" → botón "Generar recomendaciones" → lectura e interpretación.
+ 
+**Criterios de evaluación:**
+- El usuario encuentra el botón de generación sin ayuda.
+- Tiempo de espera percibido durante la generación (indicador de carga visible).
+- Comprensión de los niveles de prioridad (Alta, Media, Baja).
+- El usuario puede parafrasear al menos una recomendación con sus propias palabras.
+- Satisfacción con la utilidad percibida de las sugerencias (escala 1–5).
+
+ 
+#### Tarea 5 — Consultar predicciones de riesgo en AI Insights
+ 
+**Enunciado para el usuario:**
+> "Tienes una reunión con la dirección en una hora y necesitas explicar qué tan probable es que alguno de los proyectos se salga del presupuesto. Usa el sistema para encontrar esa información."
+ 
+**Objetivo real del usuario:** Navegar a la sección de predicciones, interpretar la gráfica de proyección y los factores de riesgo.
+ 
+**Flujo esperado:** Sidebar → "AI Insights" (`/predictions`) → resumen de severidad → gráfica → factores de riesgo.
+ 
+**Criterios de evaluación:**
+- El usuario encuentra la sección desde el sidebar sin instrucciones.
+- Comprensión de la gráfica de 3 escenarios (optimista, esperado, pesimista).
+- El usuario puede identificar el proyecto con mayor riesgo.
+- Tiempo de interpretación del panel completo (benchmark: menos de 3 minutos).
+- Satisfacción con la claridad visual (escala 1–5).
+
+ 
+#### Tarea 6 — Usar el asistente financiero de chat
+ 
+**Enunciado para el usuario:**
+> "Imagina que no tienes tiempo de revisar todos los proyectos uno por uno. Usa el asistente del sistema para preguntarle cuál es el proyecto que más presupuesto ha consumido y qué categoría concentra más gastos."
+ 
+**Objetivo real del usuario:** Interactuar con el chatbot financiero para obtener información consolidada en lenguaje natural.
+ 
+**Flujo esperado:** Botón flotante o menú → `/chat` → formulación de pregunta → lectura de respuesta.
+ 
+**Criterios de evaluación:**
+- El usuario descubre el acceso al chat sin instrucciones (ícono flotante).
+- La pregunta formulada es reconocida correctamente por el sistema.
+- La respuesta es comprensible sin conocimientos técnicos.
+- Número de intentos necesarios para obtener la respuesta deseada.
+- Satisfacción general con la experiencia del chat (escala 1–5).
+
+ 
+###  Hipótesis de Usabilidad
+ 
+Las hipótesis están formuladas con base en decisiones de diseño actuales y suposiciones sobre el comportamiento del usuario:
+ 
+| # | Hipótesis | Base del diseño |
+|---|-----------|-----------------|
+| H1 | Los usuarios completarán el formulario de nuevo proyecto sin errores gracias al formato automático del campo "Presupuesto" (COP con separadores). | Campo con formateo dinámico en `NewProjectPage`. |
+| H2 | Los usuarios no sabrán de forma inmediata que deben presionar "Generar recomendaciones" para obtener sugerencias de IA, ya que el estado vacío no es suficientemente llamativo. | Estado vacío con texto pequeño en `ProjectRecommendations`. |
+| H3 | La gráfica de proyección presupuestaria (3 escenarios) será interpretada correctamente por usuarios con experiencia financiera, pero resultará confusa para perfiles más operativos. | Gráfica SVG en `PredictionsPage` sin leyenda interactiva. |
+| H4 | El botón flotante del chat será descubierto por la mayoría de usuarios sin instrucciones, pero algunos lo asociarán con "soporte técnico" en lugar de "consulta financiera". | Ícono de burbuja de mensaje en `AppShell`. |
+| H5 | Las alertas de presupuesto (rojo/amarillo) serán identificadas correctamente, pero la diferencia entre "Moderada" y "Crítica" no será intuitiva sin leer el texto. | Uso de colores y badges en `ProjectDetailsPage`. |
+| H6 | Los usuarios comprenderán la diferencia entre "Gastos directos" y "Costo de roles" en los KPIs del proyecto después de leer las etiquetas, sin necesidad de documentación adicional. | KPI cards con subtítulo en `ProjectDetailsPage`. |
+ 
+ 
+### Preguntas de Investigación
+  
+**Relacionadas con navegación y descubrimiento:**
+- ¿Los usuarios encuentran las secciones principales (Dashboard, Proyectos, AI Insights, Chat) sin usar el buscador o ayuda externa?
+- ¿El sidebar comunica claramente la jerarquía y propósito de cada sección?
+**Relacionadas con formularios y registro de datos:**
+- ¿El usuario comprende qué información es obligatoria y cuál es opcional al crear un proyecto o gasto?
+- ¿El formato del campo de presupuesto (COP con separadores de miles) reduce o genera errores?
+**Relacionadas con la interpretación financiera:**
+- ¿Los usuarios pueden extraer conclusiones accionables de los KPIs sin formación previa en el sistema?
+- ¿Las alertas de color (rojo/ámbar) son suficientes para comunicar urgencia sin leer el texto completo?
+**Relacionadas con la IA:**
+- ¿Los usuarios confían en las recomendaciones generadas por IA o las cuestionan?
+- ¿El tiempo de respuesta al generar recomendaciones (indicador de carga) es tolerado o genera abandono?
+- ¿El chatbot responde preguntas financieras de manera que el usuario considere útil y precisa?
+**Relacionadas con la satisfacción general:**
+- ¿El sistema genera confianza como herramienta de toma de decisiones financieras?
+- ¿Hay elementos que el usuario encuentre innecesarios o que le generen confusión recurrente?
+ 
+### Criterios de Evaluación
+ 
+### Métricas cuantitativas
+ 
+| Métrica | Descripción | Benchmark esperado |
+|---------|-------------|-------------------|
+| Tasa de éxito por tarea | % de usuarios que completan cada tarea sin ayuda | ≥ 80% en todas las tareas |
+| Tiempo de completitud | Segundos/minutos por tarea | Ver benchmarks por tarea (sección 4) |
+| Número de errores | Clics en elementos incorrectos, retrocesos, recargas | ≤ 2 errores por tarea |
+| Número de intentos | Veces que el usuario debe intentar una acción antes de lograrlo | ≤ 1 reintento por tarea |
+| Tasa de abandono | % de usuarios que no completan la tarea | ≤ 10% por tarea |
+ 
+### Métricas cualitativas
+ 
+| Métrica | Método de recolección | Escala |
+|---------|----------------------|--------|
+| Satisfacción por tarea | Pregunta post-tarea | 1 (muy insatisfecho) a 5 (muy satisfecho) |
+| Confianza en la IA | Pregunta abierta + escala | 1 a 5 |
+| Claridad de la información | Observación + pregunta directa | 1 a 5 |
+| Satisfacción general (SUS simplificado) | Cuestionario al final | 0 a 100 |
+ 
+ 
+
+## Cronograma de Ejecución (Sprint 3)
+ 
+| Actividad | Responsable | Fecha estimada |
+|-----------|-------------|----------------|
+| Revisión y aprobación de este plan | Equipo completo | Inicio Sprint 3 |
+| Preparación del ambiente de pruebas | Desarrollador backend/frontend | Semana 1, Sprint 3 |
+| Reclutamiento de participantes | Product Owner / Equipo | Semana 1, Sprint 3 |
+| Ejecución de sesiones (5–8 participantes) | Moderador + Observador | Semana 2, Sprint 3 |
+| Análisis de resultados y síntesis | Equipo UX / Diseño | Semana 2–3, Sprint 3 |
+| Presentación de hallazgos y plan de mejoras | Todo el equipo | Cierre Sprint 3 |
+ 
 ---
-
-## 2. Hipótesis y Preguntas
-
-### Verificaciones:
-- ¿Las hipótesis están formuladas con base en el diseño o supuestos previos?
-- ¿Las preguntas de investigación están alineadas con las tareas?
-- ¿Los criterios de evaluación son medibles? (p. ej. tiempo, tasa de éxito, errores, satisfacción)
-
-### Hipótesis Planificadas:
-
-| # | Hipótesis | Preguntas de Investigación | Criterios de Evaluación |
-|---|-----------|---------------------------|------------------------|
-| H1 | Los usuarios pueden crear un proyecto sin ayuda | ¿Cuánto tiempo tarda un usuario en crear un proyecto? ¿Cometió errores? | Tiempo: < 2 min, Tasa de éxito: 100%, Errores: 0 |
-| H2 | El registro de gastos es rápido e intuitivo | ¿Es clara la diferencia entre categorías? ¿Se completa sin errores? | Tiempo: < 1.5 min por gasto, Satisfacción: ≥ 4/5 |
-| H3 | El asistente IA entiende y responde preguntas financieras | ¿Las respuestas son precisas y útiles? ¿El usuario comprende la respuesta? | Precisión: ≥ 90%, Comprensión: ≥ 4/5 |
-| H4 | Las alertas presupuestales son visibles | ¿El usuario identifica inmediatamente las alertas? ¿Las entiende? | Detección: < 5 seg, Comprensión: 100% |
-| H5 | El dashboard proporciona análisis útiles | ¿El usuario encuentra la información que busca? ¿Es visual y clara? | Encontrabilidad: ≥ 4/5, Claridad: ≥ 4/5 |
-
-## 3. Escenarios de Prueba
-
-1. **Escenario 1:** Usuario nuevo sin experiencia previa
-2. **Escenario 2:** Usuario con experiencia en finanzas
-3. **Escenario 3:** Usuario con bajo nivel de alfabetización digital
-
-## 4. Cronograma Previsto
-
-- **Planificación:** Semana actual (Semana de Apr 27)
-- **Ejecución:** Sprint 3 (fecha a definir)
-- **Análisis de resultados:** Post Sprint 3
-
----
-
-##  Notas
-
-- Estas pruebas son esenciales antes de hacer cambios mayores en el diseño o UX.
-- Se pueden ejecutar en fases (primero 3 usuarios, después 5) para implementar ajustes iterativos.
-- Los resultados servirán para mejorar la experiencia de usuario antes del lanzamiento final.
  
 ## Pruebas Automáticas de Software
  
