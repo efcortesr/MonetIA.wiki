@@ -83,7 +83,7 @@
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |    Realización de las historias de usuario asignadas                              |    Ninguno                        | Seguir con el desarrollo de las funcionalidades restantes                                       |
-| **Samuel Arango**               |Se inició el desarrollo de las historias de usuario asignadas para el Sprint 2, enfocadas en mejorar la integración de las recomendaciones con IA y ajustar la visualización de la información financiera del proyecto.                                  | Algunos ajustes pendientes en la comunicación entre backend y frontend para mostrar correctamente las recomendaciones.                           |                                       | Terminar los ajustes de la funcionalidad,                                                    
+| **Samuel Arango**               |Se inició el desarrollo de las historias de usuario asignadas para el Sprint 2, enfocadas en mejorar la integración de las recomendaciones con IA y ajustar la visualización de la información financiera del proyecto.                                  | Algunos ajustes pendientes en la comunicación entre backend y frontend para mostrar correctamente las recomendaciones.                           |  Terminar los ajustes de la funcionalidad,                                      |                                                    
 | **Sara Hurtado**                | Empecé a trabajar en mi HU que esta relacionada con la implementación de un chatbot  |     Ninguno                               |  continuar con  la funcionalidad     |
 
 # Weekly 12 (13-04-2026)
@@ -91,7 +91,7 @@
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             | Terminacion de las funcionalidades restantes                             |    Ninguno                        | Empezar con la planeación de las pruebas automatizadas                                       |
-| **Samuel Arango**               |Se avanzó en la implementación de los gráficos financieros, permitiendo visualizar gastos, presupuesto y saldo disponible de forma más clara. También se mejoró la integración del chatbot y su relación con las recomendaciones generadas por IA.                                  |Se presentaron detalles menores en la carga de datos para los gráficos y en el manejo de respuestas del chatbot cuando la información era incompleta.                          |                                      |Terminar los ajustes visuales de los gráficos, mejorar las respuestas del chatbot y comenzar a apoyar la documentación del Sprint 2.                                                     
+| **Samuel Arango**               |Se avanzó en la implementación de los gráficos financieros, permitiendo visualizar gastos, presupuesto y saldo disponible de forma más clara. También se mejoró la integración del chatbot y su relación con las recomendaciones generadas por IA.                                  |Se presentaron detalles menores en la carga de datos para los gráficos y en el manejo de respuestas del chatbot cuando la información era incompleta.                          |Terminar los ajustes visuales de los gráficos, mejorar las respuestas del chatbot y comenzar a apoyar la documentación del Sprint 2.                                        |                                                   
 | **Sara Hurtado**                |   Se termina las HU implentadas para este sprint                       |  ninguno         |  realizar mi parte del documento  |
 
 # Weekly 13 (20-04-2026)
@@ -100,7 +100,7 @@
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             | Implementación de las pruebas automatizadas    |    Ninguno                        | Alistar el documento del sprint 2                                       |
 | **Samuel Arango**               |                                  |                            |                                      |                                                     
-| **Sara Hurtado**                |        Realice el protocolo de las pruebas de usabilidad a implementar en el sprint 3 | ninguno        | probar que este funcionanado la aplicación y adicional revisar el entregable.|  
+| **Sara Hurtado**                |Realice el protocolo de las pruebas de usabilidad a implementar en el sprint 3 | ninguno        | probar que este funcionanado la aplicación y adicional revisar el entregable.|  
 
 # Weekly 14 (27-04-2026)
 
