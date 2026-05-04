@@ -99,7 +99,7 @@
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             | Implementación de las pruebas automatizadas    |    Ninguno                        | Alistar el documento del sprint 2                                       |
-| **Samuel Arango**               |                                  |                            |                                      |                                                     
+| **Samuel Arango**               |Se realizaron pruebas sobre los gráficos, el chatbot y el sistema de recomendaciones, corrigiendo errores de visualización y validando que la información mostrada fuera coherente con los datos financieros del proyecto.                                  |                            |Finalizar correcciones, revisar el funcionamiento general de la aplicación y dejar lista la información necesaria para la entrega del Sprint 2.                                      |                                                     
 | **Sara Hurtado**                |Realice el protocolo de las pruebas de usabilidad a implementar en el sprint 3 | ninguno        | probar que este funcionanado la aplicación y adicional revisar el entregable.|  
 
 # Weekly 14 (27-04-2026)
