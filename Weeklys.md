@@ -75,7 +75,7 @@
 | **Miembro**                     | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |    Designar las historias de usuario y tareas a cada integrante del equipo                              |    Ninguno                        | Empezar con la realización de las historias de usuario asignadas                                       |
-| **Samuel Arango**               |                                  |                        |                                       |                                                     
+| **Samuel Arango**               | Repartir y revisar las HU con el equipo de trabajo                                 |Ninguno                        |Repartir el trabajo y revisar el documento maestro                                       |                                                     
 | **Sara Hurtado**                | Se realizó una reunión para designar las HU a trabajar                        |   Ninguno       |   Empezar a realizar las historias   |
 
 # Weekly 11 (06-04-2026)
