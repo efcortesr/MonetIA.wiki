@@ -81,6 +81,18 @@ Principales hallazgos:
 
 
 # Manual de Usuario
+## Guía
+
+# Despliegue de aplicación 
+## Despliegue
+## Accesibilidad 
+## Documentación
+
+# Desarrollo de Código
+## Cumplimiento funcional
+## Gestión técnica del desarrollo
+
+
 
 # Pruebas de Reuniones 
 ## Reunión de planning
