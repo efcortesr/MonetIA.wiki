@@ -20,6 +20,8 @@ Sí. Durante las sesiones de evaluación se aplicaron las seis tareas definidas 
 
 Cada tarea se ejecutó siguiendo el flujo esperado definido previamente, permitiendo medir tiempos, errores, comprensión y satisfacción de los usuarios.
 
+---
+
 ### **2. ¿Se reclutaron y utilizaron participantes que representen al público objetivo definido?**
 
 Sí. Se trabajó con un grupo de 3 persones que representaban perfiles similares a los usuarios objetivo del sistema:
@@ -29,6 +31,8 @@ Sí. Se trabajó con un grupo de 3 persones que representaban perfiles similares
 * Participantes con poca experiencia en plataformas de gestión de proyectos, con el fin de validar la facilidad de aprendizaje y uso del sistema.(Estudiante de ingeniería de mecatrónica sin conocimiento en presupuestos de proyectos especializados en desarrollo web)
 
 Esto permitió evaluar tanto perfiles acostumbrados al análisis financiero como usuarios más operativos o inexpertos en el tema.
+
+---
 
 ### **3. ¿Se formularon correctamente las preguntas de seguimiento o entrevista posterior según el protocolo?**
 
@@ -63,11 +67,11 @@ Sí. Durante las pruebas se hicieron los análisis de los siguientes valores:
 
 Las observaciones fueron registradas durante las sesiones y solucionadas en el transcurso del Sprint.
 
+---
+
 ### **2. ¿Se hizo un correcto análisis de los resultados y se plantearon conclusiones congruentes?**
 
 Sí. El análisis permitió identificar patrones consistentes entre los usuarios y validar varias de las hipótesis planteadas inicialmente.
-
-Principales hallazgos:
 
 * El formulario de creación de proyectos fue comprendido fácilmente gracias al formato automático del presupuesto en COP, validando parcialmente la hipótesis H1.
 * La sección de predicciones fue interpretada correctamente por usuarios con experiencia financiera, mientras que usuarios más inexpertos mostraron confusión con la gráfica de escenarios, validando H3.
