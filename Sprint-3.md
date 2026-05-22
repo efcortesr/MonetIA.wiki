@@ -193,3 +193,103 @@ MVP?
 <img src="https://github.com/user-attachments/assets/2d7f8083-5c4e-420c-9b41-7ad138d24d63" width="600"/>
 
 
+Aquí tienes el contenido completo del **Manual de Usuario de MonetIA** totalmente actualizado. Puedes copiarlo directamente desde aquí para pegarlo en tu documentación oficial:
+
+***
+
+# Manual de Usuario - MonetIA
+
+> [!NOTE]
+> Bienvenido a **MonetIA**, tu plataforma inteligente para la gestión de proyectos y análisis financiero impulsado por Inteligencia Artificial (Gemini). Este manual te guiará paso a paso por todas las funcionalidades del sistema para que aproveches al máximo sus herramientas visuales, predictivas y de control de presupuesto.
+
+---
+
+## 1. Acceso al Sistema (Login y Registro)
+
+Para comenzar a utilizar MonetIA, debes iniciar sesión en la plataforma. 
+
+**Opciones de acceso:**
+1. **Selector Rápido de Cuentas (Pruebas):** En la pantalla de inicio de sesión, encontrarás un botón llamado "Selector de Cuentas Rápido". Puedes usarlo para entrar inmediatamente con cuentas preconfiguradas (por ejemplo, el perfil de "Sara Arango", líder de proyecto).
+2. **Cuenta de pruebas oficial:** Si prefieres el inicio de sesión manual, puedes utilizar las siguientes credenciales de prueba:
+   - **Usuario:** `sara@gmail.com`
+   - **Contraseña:** `2211`
+3. **Registro y Google Auth:** Puedes crear tu propia cuenta utilizando tu correo electrónico y contraseña, o autenticarte rápidamente con tu cuenta de Google.
+
+---
+
+## 2. Visión General: Dashboard Principal
+
+Una vez iniciada la sesión, la primera pantalla que verás es tu **Dashboard Consolidado**. Esta vista te ofrece una panorámica interactiva y gráfica de todos tus proyectos activos en un solo lugar.
+
+### 2.1. Indicadores Clave de Rendimiento (KPIs)
+En la parte superior encontrarás un bloque de tarjetas con métricas financieras cruciales:
+- **Presupuesto Total:** La sumatoria de todo el dinero asignado a tus proyectos.
+- **Total Gastado:** El dinero consolidado que ya ha sido consumido.
+- **Presupuesto Restante:** Dinero aún disponible para ejecución.
+- **Porcentaje de Ejecución (%):** Una barra de progreso visual que te indica qué tan rápido te estás acercando al límite presupuestal general. Si el porcentaje gastado supera drásticamente la relación con el tiempo del cronograma transcurrido, este indicador se teñirá de **rojo** para advertirte.
+
+### 2.2. Gráficas Consolidadas
+Para facilitar el análisis visual rápido, el dashboard cuenta con gráficas dinámicas:
+- **Gráfica de Gastos por Categoría (Dona/Circular):** Esta gráfica divide el total gastado en segmentos de colores por área (Ej. Licencias, Viáticos, Nómina). Al pasar el cursor (*hover*) sobre cada segmento de la dona, la gráfica revela dinámicamente el valor exacto en pesos (COP) y el porcentaje exacto que representa sobre el gran total.
+- **Gráfica de Evolución Histórica (Líneas/Barras):** Una vista cronológica que muestra el comportamiento de tus gastos acumulados mes a mes. Esta línea de tiempo te permite detectar visualmente picos de gastos inusuales en periodos específicos del año.
+
+### 2.3. Alertas IA en Tiempo Real
+A la derecha de tus gráficas, verás un panel lateral de Alertas Recientes. El motor de Inteligencia Artificial detecta y publica notificaciones automáticas clasificadas por colores y niveles de riesgo:
+- **Riesgo Crítico (Rojo):** Proyectos con sobrecostos inminentes o que han sobrepasado su presupuesto.
+- **Riesgo Moderado (Amarillo):** Ritmo de gasto acelerado y desfase leve.
+- **Informativo (Azul):** Creación de nuevos proyectos o hitos alcanzados.
+
+---
+
+## 3. Gestión y Detalles de Proyectos
+
+Al hacer clic en la sección "Proyectos" desde la barra lateral (Sidebar), podrás ver la lista completa de tus iniciativas. Al entrar a un proyecto específico, se habilitará el **Dashboard Financiero del Proyecto**.
+
+### 3.1. Dashboard Financiero del Proyecto
+Este panel es una versión detallada y aislada de los gastos de un único proyecto. Lo que puedes visualizar e interactuar aquí incluye:
+- **KPIs Específicos del Proyecto:** Las mismas tarjetas de progreso (Presupuesto, Gastado, Restante), pero enfocadas únicamente en el dinero asignado a este único entorno.
+- **Filtros Dinámicos:** En la parte superior, puedes filtrar de inmediato todas las gráficas del proyecto por **rango de fechas** y por **categoría de gasto**.
+- **Gráfica "Evolución del Gasto en el Tiempo" (Líneas):** Muestra de forma acumulativa cómo el proyecto ha quemado su presupuesto desde la fecha de inicio hasta el día de hoy, reaccionando en vivo a los filtros aplicados.
+- **Tabla Detallada de Gastos y Roles:** En la parte inferior, verás el registro exacto de cada transacción, detallando quién registró el gasto, la categoría, la fecha y el monto.
+
+### 3.2. Configuración de Roles y Registro de Gastos
+- **Registro de Gastos:** Usando el botón "+" podrás ingresar un nuevo gasto. Tan pronto como el gasto es guardado, las gráficas superiores se recalcularán y dibujarán el cambio en tiempo real.
+- **Asignación de Roles:** Permite configurar un equipo de trabajo asignándoles un Salario Mensual. El sistema sumará automáticamente esto como un "gasto recurrente" dentro de los KPIs de recursos humanos. Si te equivocas en un rol o gasto, puedes presionar el ícono de la **papelera** para eliminarlo y restaurar el presupuesto de inmediato.
+
+---
+
+## 4. Predicciones y Análisis con IA (Gemini)
+
+> [!TIP]
+> MonetIA no solo reporta el pasado, sino que predice el futuro de tus finanzas. Accede a la pestaña **Predicciones** en el menú principal para desbloquear las capacidades de la IA.
+
+### 4.1. Gráfica de Escenarios de Proyección Financiera (Gráfica de Áreas)
+Esta es una de las vistas gráficas más potentes y cruciales de la plataforma. El motor de IA analiza tus registros, traza tu histórico y proyecta varias curvas de tendencia hacia el final de las fechas del proyecto. Dentro de este panel observarás:
+- **Línea Punteada Horizontal (Presupuesto Base):** Representa el techo máximo de dinero permitido.
+- **Escenario Pesimista (Sombreado y línea Roja):** Qué pasaría con tus fondos si surgen imprevistos o los gastos se descontrolan.
+- **Escenario Esperado (Sombreado y línea Gris):** La proyección más realista basada en el ritmo de consumo natural actual.
+- **Escenario Optimista (Sombreado y línea Verde):** La proyección hacia la que debes aspirar si se aplican políticas de ahorro y recortes.
+
+Si cualquiera de estas tres líneas cruza la "Línea Punteada" (techo) antes de llegar a la fecha de término del proyecto, la IA levantará automáticamente una alerta de **sobrecosto inminente** y su grado de severidad.
+
+### 4.2. Recomendaciones Inteligentes (Action Items)
+A la par de las proyecciones, la IA genera un panel dinámico de tarjetas interactivo con recomendaciones de acción (ej. "Revisar costos excesivos en licenciamiento de Software en el Q2"). Como usuario, tienes el poder de **Aprobar** o **Descartar** estas sugerencias mediante botones de acción directa, lo que le indica al algoritmo cuáles fueron útiles.
+
+### 4.3. Asistente Financiero (Chatbot)
+En la sección de Chat de la barra de navegación, cuentas con un asistente interactivo capaz de "leer" tus números. Puedes consultarle libremente (con lenguaje natural):
+* "¿Qué proyecto está en mayor riesgo de sobrecosto en este momento?"
+* "Hazme un resumen del presupuesto y estado del proyecto Alpha."
+* "¿En qué categoría exacta de gastos he quemado más dinero durante este trimestre?"
+
+---
+
+## 5. Exportación de Reportes Ejecutivos
+
+> [!IMPORTANT]
+> Puedes extraer todas las visualizaciones y datos tabulados de MonetIA para presentarlos a clientes, auditores o juntas directivas.
+
+Dentro del Dashboard Financiero de cualquier proyecto, ubica el botón azul **"Exportar Reporte"** y elige tu formato:
+- **Reporte PDF (Documento Visual):** Ideal para gerencia y juntas. Este formato captura ("congela") el estado exacto de tus gráficas de dona, evolución de líneas y el resumen de las tarjetas KPI, consolidándolo todo en un documento formal listo para imprimir o proyectar en pantalla.
+- **Reporte Excel .xlsx (Documento Crudo):** Perfecto para contadores y analistas de datos que requieran cruzar la información. Este reporte descarga una hoja de cálculo nativa y sin procesar con todas las filas de gastos y salarios del proyecto, respetando los filtros de tiempo o categoría que tuvieras aplicados antes de dar clic a descargar.
+
+
