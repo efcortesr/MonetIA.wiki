@@ -290,8 +290,6 @@ si contiene todo el MVP donde se puede corroborar el trabajo colaborativo durant
 <img src="https://github.com/user-attachments/assets/2d7f8083-5c4e-420c-9b41-7ad138d24d63" width="600"/>
 
 
-Aquí tienes el contenido completo del **Manual de Usuario de MonetIA** totalmente actualizado. Puedes copiarlo directamente desde aquí para pegarlo en tu documentación oficial:
 
-***
 
 
