@@ -1,6 +1,12 @@
 # Versión final caso de negocio
 ## Análisis
+
+¿El análisis demuestra si el proyecto es viable técnica y
+operativamente según la información presentada?
+
 ## Conclusión
+¿La conclusión del Caso de Negocio es coherente con el
+análisis de viabilidad y costo-beneficio del proyecto?
 
 # Ejecución de pruebas de usabilidad
 
@@ -86,15 +92,38 @@ Sí. El análisis permitió identificar patrones consistentes entre los usuarios
 
 # Manual de Usuario
 ## Guía
+¿El manual explica de forma clara, paso a paso, cómo utilizar
+las funciones principales de la aplicación, con un lenguaje
+accesible para el público objetivo?
+● ¿Incluye capturas de pantalla, ejemplos visuales o diagramas
+que facilitan la comprensión del uso de la app?
 
 # Despliegue de aplicación 
 ## Despliegue
+● ¿La aplicación está desplegada correctamente en
+
+una nube pública?
+
+● En caso de tener un despliegue automático: ¿Es el
+proceso mantenible y escalable?
+● En caso de tener un despliegue manual: ¿Es el
+proceso seguro y resiliente a errores?
 ## Accesibilidad 
+¿La aplicación es accesible desde internet?
 ## Documentación
+¿La documentación del proceso de despliegue es
+
+completa y clara?
 
 # Desarrollo de Código
 ## Cumplimiento funcional
+¿Las historias de usuario planeadas para el Sprint 3 fueron
+implementadas correctamente en el MVP?
 ## Gestión técnica del desarrollo
+¿Se usaron adecuadamente las herramientas de desarrollo
+como Git?
+● ¿El repositorio contiene todo el código correspondiente al
+MVP?
 
 
 
