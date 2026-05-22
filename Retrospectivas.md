@@ -22,8 +22,11 @@
 
 ---
 
-# Retrospectiva 4
+# Retrospectiva 4 – Entrega Final
 
 | 1. ¿Qué deberíamos continuar haciendo (buenas prácticas)? | 2. ¿Qué deberíamos empezar a hacer (mejoras en el proceso)? | 3. ¿Qué deberíamos dejar de hacer (problemas)? |
 |---|---|---|
-| Continuar validando el trabajo realizado entre todos antes de integrar cambios y mantener una comunicación abierta para resolver dudas rápidamente. | Empezar a realizar pruebas con mayor frecuencia durante el desarrollo para identificar errores antes de la entrega final. | Evitar extender demasiado las reuniones y enfocarnos más en decisiones concretas y acciones para avanzar en el sprint. |
+| Continuar con el trabajo colaborativo, la división equilibrada de responsabilidades y la revisión conjunta de entregables, ya que esto permitió completar el proyecto y cumplir con los objetivos planteados. También mantener la disposición del equipo para apoyarse mutuamente y adaptarse ante dificultades. | Para futuros proyectos, empezar a definir desde etapas tempranas una planeación más detallada del tiempo, incluyendo espacios para pruebas, correcciones y validaciones finales para llegar con menos presión a la entrega. | Dejar de postergar tareas complejas para las últimas semanas y reducir reuniones extensas sin objetivos concretos, buscando reuniones más enfocadas y orientadas a resultados. |
+
+### Conclusión
+Como equipo consideramos que logramos cumplir satisfactoriamente con la entrega final del proyecto. Durante el proceso enfrentamos retos relacionados con la definición inicial del problema, organización del tiempo y coordinación de actividades, pero logramos resolverlos mediante comunicación y trabajo colaborativo. Esta experiencia permitió fortalecer la capacidad de planificación, adaptación y trabajo en equipo, dejando aprendizajes importantes para futuros proyectos.
