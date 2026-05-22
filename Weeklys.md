@@ -108,4 +108,30 @@
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés**             |   Finalizacion al completo y entrega del sprint 2                              |    Ninguno                        | Planear el sprint 3                                       |
 | **Samuel Arango**               |Se finalizaron los ajustes del Sprint 2, incluyendo la revisión de los gráficos, el chatbot, las recomendaciones con IA y la documentación final. También se apoyó la entrega del sprint junto con el equipo.                                  |      Ninguno                     |            Comenzar la planeación del ultimo sprint                        |                                                     
-| **Sara Hurtado**                |          Se finalizo el sprint 2 y nos reunimos para mostrar lo realizado y modificar problemas pequeños                 | ninguno           |   planear el sprint 3  |                        
+| **Sara Hurtado**                |          Se finalizo el sprint 2 y nos reunimos para mostrar lo realizado y modificar problemas pequeños                 | ninguno           |   planear el sprint 3  | 
+
+# Weekly 15 (4-05-2026)
+
+| **Miembro** | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
+|---------------------------------|----------------------------------|----------------------------|----------------------------------------|
+| **Emmanuel Cortés** |  |  |  |
+| **Samuel Arango** |  |  |  |
+| **Sara Hurtado** | Planeación Sprint 3  | ninguno  | Desarrollar mis funcionalidades para el ultimo sprint |
+
+# Weekly 16 (11-05-2026)
+
+| **Miembro** | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
+|---------------------------------|----------------------------------|----------------------------|----------------------------------------|
+| **Emmanuel Cortés** |  |  |  |
+| **Samuel Arango** |  |  |  |
+| **Sara Hurtado** | Empecé a desarrollar mis HU q eran los no funcionales y el protocolo de usabilidad | Hubo q corregir errores demostrados por los usuarios q usaron la aplicación |  finalizar la wiki y presentar el sprint 3 |
+
+# Weekly 17 (18-05-2026)
+
+| **Miembro** | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
+|---------------------------------|----------------------------------|----------------------------|----------------------------------------|
+| **Emmanuel Cortés** |  |  |  |
+| **Samuel Arango** |  |  |  |
+| **Sara Hurtado** | Presentación MVP de nuestro proyecto  | ninguno | ninguno |
+
+                       
