@@ -1,12 +1,24 @@
 # Versión final caso de negocio
 ## Análisis
 
-¿El análisis demuestra si el proyecto es viable técnica y
-operativamente según la información presentada?
+El análisis sí demuestra que el proyecto **MonetIA** es viable técnica y operativamente según la información presentada. La aplicación cuenta con una arquitectura funcional dividida en dos componentes principales: un **backend en Django REST Framework** y un **frontend en Next.js**. Esta separación permite organizar mejor las responsabilidades del sistema, mantener el código de forma modular y desplegar cada componente de manera independiente.
+
+Desde el punto de vista técnico, el backend expone servicios para la gestión de proyectos, roles, gastos, categorías, alertas, predicciones, recomendaciones, autenticación y chat. Esto demuestra que la lógica principal del sistema ya está implementada y que el MVP no se limita únicamente a una interfaz visual, sino que cuenta con una API funcional para soportar las operaciones principales.
+
+Desde el punto de vista operativo, MonetIA responde a una necesidad clara: apoyar la gestión financiera de proyectos mediante el registro de presupuestos, gastos y roles, el análisis del estado financiero, la generación de alertas automáticas y el uso de inteligencia artificial para recomendaciones. La aplicación permite que los usuarios comprendan mejor el estado económico de sus proyectos, anticipen riesgos y tomen decisiones con base en datos.
+
+Además, el sistema incluye funcionalidades de valor para el usuario final, como el análisis financiero por proyecto, predicciones de riesgo, alertas presupuestales, recomendaciones apoyadas por Gemini y exportación de reportes en PDF y Excel. Estas características fortalecen la viabilidad del MVP, ya que demuestran que el sistema puede ser usado en un contexto real de seguimiento financiero y no solo como una prueba técnica.
+
+Sin embargo, para un entorno productivo completo se deben considerar algunos ajustes técnicos, como utilizar PostgreSQL en lugar de SQLite, configurar correctamente las variables de entorno, definir `ALLOWED_HOSTS`, configurar CORS, manejar archivos estáticos con `STATIC_ROOT` y proteger las claves sensibles como `DJANGO_SECRET_KEY` y `GEMINI_API_KEY`. Con estos ajustes, el proyecto puede operar de forma más segura, estable y escalable.
 
 ## Conclusión
-¿La conclusión del Caso de Negocio es coherente con el
-análisis de viabilidad y costo-beneficio del proyecto?
+La conclusión del Caso de Negocio es coherente con el análisis de viabilidad y costo-beneficio del proyecto, ya que MonetIA resuelve un problema real relacionado con la planeación, control y seguimiento financiero de proyectos. El sistema permite centralizar información presupuestal, registrar gastos, visualizar indicadores, generar reportes y recibir apoyo de inteligencia artificial para interpretar riesgos y recomendaciones.
+
+El beneficio principal de la aplicación está en reducir el trabajo manual, mejorar la visibilidad del estado financiero de los proyectos y apoyar la toma de decisiones con información más clara y organizada. Esto genera valor para usuarios que necesitan controlar presupuestos, identificar desviaciones y anticiparse a posibles sobrecostos.
+
+En términos de costos, el proyecto es viable porque puede desplegarse inicialmente en servicios de bajo costo o con planes gratuitos, como Vercel para el frontend, Render para el backend y una base de datos PostgreSQL administrada. Esta estrategia permite tener una versión funcional y accesible desde internet sin requerir una infraestructura compleja desde el inicio.
+
+Por lo tanto, MonetIA es viable como MVP académico y también tiene potencial de crecimiento hacia una solución más robusta. El costo inicial de despliegue y mantenimiento es bajo en comparación con los beneficios que ofrece: automatización de análisis financiero, reportes, alertas, predicciones y recomendaciones inteligentes.
 
 # Ejecución de pruebas de usabilidad
 
@@ -100,20 +112,66 @@ que facilitan la comprensión del uso de la app?
 
 # Despliegue de aplicación 
 ## Despliegue
-● ¿La aplicación está desplegada correctamente en
+Sí. La aplicación está preparada para desplegarse en una nube pública separando sus componentes principales: el **frontend Next.js** en Vercel y el **backend Django** en Render. Esta separación facilita el mantenimiento del sistema, porque cada componente puede desplegarse, actualizarse y corregirse de forma independiente.
 
-una nube pública?
+El backend se despliega como un servicio web en Render, donde se configuran las dependencias de Python, las migraciones de Django, los archivos estáticos y las variables de entorno necesarias. El frontend se despliega en Vercel, aprovechando su integración con proyectos Next.js y despliegues automáticos desde GitHub.
 
-● En caso de tener un despliegue automático: ¿Es el
-proceso mantenible y escalable?
-● En caso de tener un despliegue manual: ¿Es el
-proceso seguro y resiliente a errores?
+El proceso de despliegue automático es mantenible y escalable porque cada cambio subido al repositorio puede activar un nuevo despliegue sin necesidad de hacer el proceso manualmente. Además, al tener backend, frontend y base de datos separados, cada parte puede escalarse de acuerdo con sus necesidades. Por ejemplo, si aumenta el uso de la interfaz, se puede escalar el frontend; si aumentan las consultas, se puede fortalecer el backend o la base de datos.
+
+Para que el proceso sea seguro y resiliente, las credenciales y configuraciones sensibles no deben estar escritas directamente en el código. Deben manejarse mediante variables de entorno, como:
+
+```env
+DJANGO_SECRET_KEY=clave_segura
+DJANGO_DEBUG=False
+DJANGO_ALLOWED_HOSTS=dominio_del_backend
+DJANGO_CORS_ALLOWED_ORIGINS=url_del_frontend
+DJANGO_CSRF_TRUSTED_ORIGINS=url_del_frontend
+GEMINI_API_KEY=clave_de_gemini
+NEXT_PUBLIC_API_URL=url_del_backend/api/v1
+```
+
+También se recomienda usar PostgreSQL en producción, configurar correctamente `STATIC_ROOT` para los archivos estáticos y validar el funcionamiento del backend mediante el endpoint de salud `/api/health/`.
 ## Accesibilidad 
-¿La aplicación es accesible desde internet?
-## Documentación
-¿La documentación del proceso de despliegue es
+Sí. La aplicación puede ser accesible desde internet mediante las URLs públicas generadas por las plataformas de despliegue. El frontend queda disponible para los usuarios desde una URL pública de Vercel, mientras que el backend queda expuesto desde una URL pública de Render.
 
-completa y clara?
+Para validar la accesibilidad del backend se puede probar el endpoint:
+
+```txt
+https://monetia-rk98.onrender.com/api/health/
+```
+
+Cuando el backend está correctamente configurado, debe responder:
+
+```json
+{"status": "ok"}
+```
+
+Si aparece un error `Bad Request (400)`, normalmente significa que falta configurar el dominio público de Render en la variable `DJANGO_ALLOWED_HOSTS`. Por ejemplo:
+
+```env
+DJANGO_ALLOWED_HOSTS=monetia-rk98.onrender.com
+```
+
+Después de corregir esa variable y redesplegar el servicio, el backend debe quedar accesible desde internet. Luego, el frontend debe conectarse a ese backend usando la variable:
+
+```env
+NEXT_PUBLIC_API_URL=https://monetia-rk98.onrender.com/api/v1
+```
+## Documentación
+La documentación actual explica cómo ejecutar el proyecto de forma local, incluyendo la instalación de dependencias, configuración de variables de entorno, migraciones y ejecución del backend y frontend. Sin embargo, para que el proceso de despliegue sea completamente claro, se recomienda complementar el README con una sección específica llamada **Despliegue en Producción**.
+
+Esa sección debe explicar de forma paso a paso:
+
+* Cómo desplegar el backend Django en Render.
+* Cómo desplegar el frontend Next.js en Vercel.
+* Qué variables de entorno deben configurarse.
+* Cómo conectar el frontend con el backend mediante `NEXT_PUBLIC_API_URL`.
+* Cómo configurar `DJANGO_ALLOWED_HOSTS`, CORS y CSRF.
+* Cómo ejecutar migraciones y recolectar archivos estáticos.
+* Cómo probar el backend usando `/api/health/`.
+* Qué errores comunes pueden aparecer, como `Bad Request (400)`, problemas de CORS o falta de `STATIC_ROOT`.
+
+Con esta documentación, el proceso de despliegue queda más completo, repetible y fácil de mantener para cualquier integrante del equipo.
 
 # Desarrollo de Código
 ## Cumplimiento funcional
