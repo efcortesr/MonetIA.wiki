@@ -104,99 +104,6 @@ Sí. El análisis permitió identificar patrones consistentes entre los usuarios
 
 # Manual de Usuario
 ## Guía
-¿El manual explica de forma clara, paso a paso, cómo utilizar
-las funciones principales de la aplicación, con un lenguaje
-accesible para el público objetivo?
-● ¿Incluye capturas de pantalla, ejemplos visuales o diagramas
-que facilitan la comprensión del uso de la app?
-
-# Despliegue de aplicación 
-## Despliegue
-Sí. La aplicación está preparada para desplegarse en una nube pública separando sus componentes principales: el **frontend Next.js** en Vercel y el **backend Django** en Render. Esta separación facilita el mantenimiento del sistema, porque cada componente puede desplegarse, actualizarse y corregirse de forma independiente.
-
-El backend se despliega como un servicio web en Render, donde se configuran las dependencias de Python, las migraciones de Django, los archivos estáticos y las variables de entorno necesarias. El frontend se despliega en Vercel, aprovechando su integración con proyectos Next.js y despliegues automáticos desde GitHub.
-
-El proceso de despliegue automático es mantenible y escalable porque cada cambio subido al repositorio puede activar un nuevo despliegue sin necesidad de hacer el proceso manualmente. Además, al tener backend, frontend y base de datos separados, cada parte puede escalarse de acuerdo con sus necesidades. Por ejemplo, si aumenta el uso de la interfaz, se puede escalar el frontend; si aumentan las consultas, se puede fortalecer el backend o la base de datos.
-
-Para que el proceso sea seguro y resiliente, las credenciales y configuraciones sensibles no deben estar escritas directamente en el código. Deben manejarse mediante variables de entorno, como:
-
-```env
-DJANGO_SECRET_KEY=clave_segura
-DJANGO_DEBUG=False
-DJANGO_ALLOWED_HOSTS=dominio_del_backend
-DJANGO_CORS_ALLOWED_ORIGINS=url_del_frontend
-DJANGO_CSRF_TRUSTED_ORIGINS=url_del_frontend
-GEMINI_API_KEY=clave_de_gemini
-NEXT_PUBLIC_API_URL=url_del_backend/api/v1
-```
-
-También se recomienda usar PostgreSQL en producción, configurar correctamente `STATIC_ROOT` para los archivos estáticos y validar el funcionamiento del backend mediante el endpoint de salud `/api/health/`.
-## Accesibilidad 
-Sí. La aplicación puede ser accesible desde internet mediante las URLs públicas generadas por las plataformas de despliegue. El frontend queda disponible para los usuarios desde una URL pública de Vercel, mientras que el backend queda expuesto desde una URL pública de Render.
-
-Para validar la accesibilidad del backend se puede probar el endpoint:
-
-```txt
-https://monetia-rk98.onrender.com/api/health/
-```
-
-Cuando el backend está correctamente configurado, debe responder:
-
-```json
-{"status": "ok"}
-```
-
-Si aparece un error `Bad Request (400)`, normalmente significa que falta configurar el dominio público de Render en la variable `DJANGO_ALLOWED_HOSTS`. Por ejemplo:
-
-```env
-DJANGO_ALLOWED_HOSTS=monetia-rk98.onrender.com
-```
-
-Después de corregir esa variable y redesplegar el servicio, el backend debe quedar accesible desde internet. Luego, el frontend debe conectarse a ese backend usando la variable:
-
-```env
-NEXT_PUBLIC_API_URL=https://monetia-rk98.onrender.com/api/v1
-```
-## Documentación
-La documentación actual explica cómo ejecutar el proyecto de forma local, incluyendo la instalación de dependencias, configuración de variables de entorno, migraciones y ejecución del backend y frontend. Sin embargo, para que el proceso de despliegue sea completamente claro, se recomienda complementar el README con una sección específica llamada **Despliegue en Producción**.
-
-Esa sección debe explicar de forma paso a paso:
-
-* Cómo desplegar el backend Django en Render.
-* Cómo desplegar el frontend Next.js en Vercel.
-* Qué variables de entorno deben configurarse.
-* Cómo conectar el frontend con el backend mediante `NEXT_PUBLIC_API_URL`.
-* Cómo configurar `DJANGO_ALLOWED_HOSTS`, CORS y CSRF.
-* Cómo ejecutar migraciones y recolectar archivos estáticos.
-* Cómo probar el backend usando `/api/health/`.
-* Qué errores comunes pueden aparecer, como `Bad Request (400)`, problemas de CORS o falta de `STATIC_ROOT`.
-
-Con esta documentación, el proceso de despliegue queda más completo, repetible y fácil de mantener para cualquier integrante del equipo.
-
-# Desarrollo de Código
-## Cumplimiento funcional
-¿Las historias de usuario planeadas para el Sprint 3 fueron
-implementadas correctamente en el MVP?
-## Gestión técnica del desarrollo
-¿Se usaron adecuadamente las herramientas de desarrollo
-como Git?
-● ¿El repositorio contiene todo el código correspondiente al
-MVP?
-
-
-
-# Pruebas de Reuniones 
-## Reunión de planning
-<img src="https://github.com/user-attachments/assets/d85ab054-abbe-4a53-8858-1567563ffe9f" width="600"/>
-
-## Reunión con la PO
-<img src="https://github.com/user-attachments/assets/2d7f8083-5c4e-420c-9b41-7ad138d24d63" width="600"/>
-
-
-Aquí tienes el contenido completo del **Manual de Usuario de MonetIA** totalmente actualizado. Puedes copiarlo directamente desde aquí para pegarlo en tu documentación oficial:
-
-***
-
 # Manual de Usuario - MonetIA
 
 > [!NOTE]
@@ -291,5 +198,100 @@ En la sección de Chat de la barra de navegación, cuentas con un asistente inte
 Dentro del Dashboard Financiero de cualquier proyecto, ubica el botón azul **"Exportar Reporte"** y elige tu formato:
 - **Reporte PDF (Documento Visual):** Ideal para gerencia y juntas. Este formato captura ("congela") el estado exacto de tus gráficas de dona, evolución de líneas y el resumen de las tarjetas KPI, consolidándolo todo en un documento formal listo para imprimir o proyectar en pantalla.
 - **Reporte Excel .xlsx (Documento Crudo):** Perfecto para contadores y analistas de datos que requieran cruzar la información. Este reporte descarga una hoja de cálculo nativa y sin procesar con todas las filas de gastos y salarios del proyecto, respetando los filtros de tiempo o categoría que tuvieras aplicados antes de dar clic a descargar.
+
+
+
+# Despliegue de aplicación 
+## Despliegue
+Sí. La aplicación está preparada para desplegarse en una nube pública separando sus componentes principales: el **frontend Next.js** en Vercel y el **backend Django** en Render. Esta separación facilita el mantenimiento del sistema, porque cada componente puede desplegarse, actualizarse y corregirse de forma independiente.
+
+El backend se despliega como un servicio web en Render, donde se configuran las dependencias de Python, las migraciones de Django, los archivos estáticos y las variables de entorno necesarias. El frontend se despliega en Vercel, aprovechando su integración con proyectos Next.js y despliegues automáticos desde GitHub.
+
+El proceso de despliegue automático es mantenible y escalable porque cada cambio subido al repositorio puede activar un nuevo despliegue sin necesidad de hacer el proceso manualmente. Además, al tener backend, frontend y base de datos separados, cada parte puede escalarse de acuerdo con sus necesidades. Por ejemplo, si aumenta el uso de la interfaz, se puede escalar el frontend; si aumentan las consultas, se puede fortalecer el backend o la base de datos.
+
+Para que el proceso sea seguro y resiliente, las credenciales y configuraciones sensibles no deben estar escritas directamente en el código. Deben manejarse mediante variables de entorno, como:
+
+```env
+DJANGO_SECRET_KEY=clave_segura
+DJANGO_DEBUG=False
+DJANGO_ALLOWED_HOSTS=dominio_del_backend
+DJANGO_CORS_ALLOWED_ORIGINS=url_del_frontend
+DJANGO_CSRF_TRUSTED_ORIGINS=url_del_frontend
+GEMINI_API_KEY=clave_de_gemini
+NEXT_PUBLIC_API_URL=url_del_backend/api/v1
+```
+
+También se recomienda usar PostgreSQL en producción, configurar correctamente `STATIC_ROOT` para los archivos estáticos y validar el funcionamiento del backend mediante el endpoint de salud `/api/health/`.
+## Accesibilidad 
+Sí. La aplicación puede ser accesible desde internet mediante las URLs públicas generadas por las plataformas de despliegue. El frontend queda disponible para los usuarios desde una URL pública de Vercel, mientras que el backend queda expuesto desde una URL pública de Render.
+
+Para validar la accesibilidad del backend se puede probar el endpoint:
+
+```txt
+https://monetia-rk98.onrender.com/api/health/
+```
+
+Cuando el backend está correctamente configurado, debe responder:
+
+```json
+{"status": "ok"}
+```
+
+Si aparece un error `Bad Request (400)`, normalmente significa que falta configurar el dominio público de Render en la variable `DJANGO_ALLOWED_HOSTS`. Por ejemplo:
+
+```env
+DJANGO_ALLOWED_HOSTS=monetia-rk98.onrender.com
+```
+
+Después de corregir esa variable y redesplegar el servicio, el backend debe quedar accesible desde internet. Luego, el frontend debe conectarse a ese backend usando la variable:
+
+```env
+NEXT_PUBLIC_API_URL=https://monetia-rk98.onrender.com/api/v1
+```
+## Documentación
+La documentación actual explica cómo ejecutar el proyecto de forma local, incluyendo la instalación de dependencias, configuración de variables de entorno, migraciones y ejecución del backend y frontend. Sin embargo, para que el proceso de despliegue sea completamente claro, se recomienda complementar el README con una sección específica llamada **Despliegue en Producción**.
+
+Esa sección debe explicar de forma paso a paso:
+
+* Cómo desplegar el backend Django en Render.
+* Cómo desplegar el frontend Next.js en Vercel.
+* Qué variables de entorno deben configurarse.
+* Cómo conectar el frontend con el backend mediante `NEXT_PUBLIC_API_URL`.
+* Cómo configurar `DJANGO_ALLOWED_HOSTS`, CORS y CSRF.
+* Cómo ejecutar migraciones y recolectar archivos estáticos.
+* Cómo probar el backend usando `/api/health/`.
+* Qué errores comunes pueden aparecer, como `Bad Request (400)`, problemas de CORS o falta de `STATIC_ROOT`.
+
+Con esta documentación, el proceso de despliegue queda más completo, repetible y fácil de mantener para cualquier integrante del equipo.
+
+# Desarrollo de Código
+## Cumplimiento funcional
+**¿Las historias de usuario planeadas para el Sprint 3 fueron implementadas correctamente en el MVP?**
+
+Todas las HU planteadas para este sprint 3 se ejecutaron correctamente.
+
+## Gestión técnica del desarrollo
+
+**1. ¿Se usaron adecuadamente las herramientas de desarrollo como Git?**
+
+En cuanto tecnicas de desarrollo también se hizo un buen trabajo usamos un ambiente virtual, git el buen uso de los commits, branch y pull request.
+
+**2.¿El repositorio contiene todo el código correspondiente al MVP?**
+
+si contiene todo el MVP donde se puede corroborar el trabajo colaborativo durante todo el semestre
+
+
+
+# Pruebas de Reuniones 
+## Reunión de planning
+<img src="https://github.com/user-attachments/assets/d85ab054-abbe-4a53-8858-1567563ffe9f" width="600"/>
+
+## Reunión con la PO
+<img src="https://github.com/user-attachments/assets/2d7f8083-5c4e-420c-9b41-7ad138d24d63" width="600"/>
+
+
+Aquí tienes el contenido completo del **Manual de Usuario de MonetIA** totalmente actualizado. Puedes copiarlo directamente desde aquí para pegarlo en tu documentación oficial:
+
+***
 
 
