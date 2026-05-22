@@ -115,14 +115,14 @@
 | **Miembro** | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés** | Empezar con el desarrollo de las funcionalidades propuestas para el ultimo sprint | NInguno | Seguir con el desarrollo de nuevas funcionalidades y empezar a revisar los estandares de calidad del codigo |
-| **Samuel Arango** |  |  |  |
+| **Samuel Arango** |Repartit las HU restantes  | Ninguno | Desarrollar el trabajo pendiente |
 | **Sara Hurtado** | Planeación Sprint 3  | ninguno  | Desarrollar mis funcionalidades para el ultimo sprint |
 
 # Weekly 16 (11-05-2026)
 | **Miembro** | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés** | Terminar las funcionalidades que se me asignaron para este sprint  | ninguno | Empezar a ultimar detalles para la entrega del sprint 3  |
-| **Samuel Arango** |  |  |  |
+| **Samuel Arango** |Programar reunion con la PO  | Conseguir un buen horario ya que dalta una semana para presentar | Realizar documento maestro |
 | **Sara Hurtado** | Empecé a desarrollar mis HU q eran los no funcionales y el protocolo de usabilidad | Hubo q corregir errores demostrados por los usuarios q usaron la aplicación |  finalizar la wiki y presentar el sprint 3 |
 
 # Weekly 17 (18-05-2026)
@@ -130,7 +130,7 @@
 | **Miembro** | **1. Trabajo completado en la última semana** | **2. Problemas?** | **3. Planeación para esta semana** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------------------|
 | **Emmanuel Cortés** | Entregar el sprint 3 | ninguno | ninguno  |
-| **Samuel Arango** |  |  |  |
+| **Samuel Arango** |Finalizar completamente la app web  |Ninguno | Ninguno |
 | **Sara Hurtado** | Presentación MVP de nuestro proyecto  | ninguno | ninguno |
 
                        
